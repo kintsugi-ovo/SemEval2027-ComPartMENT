@@ -1,0 +1,682 @@
+[{"stream_name":"stderr","time":7.951765401,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.951841281,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.951848275,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.951853159,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.585567251,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.585600304,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.585605593,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.585609345,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":9.779329772,"data":"{'v25': 225, 'v24': 240}\n"}
+,{"stream_name":"stdout","time":9.821304992,"data":"-0.8 0.16798161486607552\n"}
+,{"stream_name":"stdout","time":9.821351056,"data":"-0.5 0.2689414213699951\n"}
+,{"stream_name":"stdout","time":9.821356669,"data":"-0.2 0.401312339887548\n"}
+,{"stream_name":"stdout","time":9.989087407,"data":"Tesla T4\n"}
+,{"stream_name":"stdout","time":9.989161064,"data":"Tesla T4\n"}
+,{"stream_name":"stdout","time":9.989167057,"data":"\n"}
+,{"stream_name":"stdout","time":9.991672641,"data":"v25/base started on T4 0\n"}
+,{"stream_name":"stdout","time":9.994018602,"data":"v25/fixed started on T4 1\n"}
+,{"stream_name":"stdout","time":9.995107529,"data":"V26 waiting for v25/base, v25/fixed\n"}
+,{"stream_name":"stdout","time":40.002253825,"data":"V26 waiting for v25/base, v25/fixed\n"}
+,{"stream_name":"stdout","time":69.997113283,"data":"V26 waiting for v25/base, v25/fixed\n"}
+,{"stream_name":"stdout","time":100.004505577,"data":"V26 waiting for v25/base, v25/fixed\n"}
+,{"stream_name":"stdout","time":130.000452533,"data":"V26 waiting for v25/base, v25/fixed\n"}
+,{"stream_name":"stdout","time":160.006632514,"data":"V26 waiting for v25/base, v25/fixed\n"}
+,{"stream_name":"stdout","time":190.002755299,"data":"V26 waiting for v25/base, v25/fixed\n"}
+,{"stream_name":"stdout","time":220.009583612,"data":"V26 waiting for v25/base, v25/fixed\n"}
+,{"stream_name":"stdout","time":250.00501169,"data":"V26 waiting for v25/base, v25/fixed\n"}
+,{"stream_name":"stdout","time":280.011771872,"data":"V26 waiting for v25/base, v25/fixed\n"}
+,{"stream_name":"stdout","time":310.007244696,"data":"V26 waiting for v25/base, v25/fixed\n"}
+,{"stream_name":"stdout","time":340.015122439,"data":"V26 waiting for v25/base, v25/fixed\n"}
+,{"stream_name":"stdout","time":370.009883941,"data":"V26 waiting for v25/base, v25/fixed\n"}
+,{"stream_name":"stdout","time":400.017866009,"data":"V26 waiting for v25/base, v25/fixed\n"}
+,{"stream_name":"stdout","time":430.011976102,"data":"V26 waiting for v25/base, v25/fixed\n"}
+,{"stream_name":"stdout","time":460.018880495,"data":"V26 waiting for v25/base, v25/fixed\n"}
+,{"stream_name":"stdout","time":490.01376181,"data":"V26 waiting for v25/base, v25/fixed\n"}
+,{"stream_name":"stdout","time":520.020943418,"data":"V26 waiting for v25/base, v25/fixed\n"}
+,{"stream_name":"stdout","time":550.016277901,"data":"V26 waiting for v25/base, v25/fixed\n"}
+,{"stream_name":"stdout","time":580.023872623,"data":"V26 waiting for v25/base, v25/fixed\n"}
+,{"stream_name":"stdout","time":610.019041574,"data":"V26 waiting for v25/base, v25/fixed\n"}
+,{"stream_name":"stdout","time":640.026804824,"data":"V26 waiting for v25/base, v25/fixed\n"}
+,{"stream_name":"stdout","time":670.023981083,"data":"V26 waiting for v25/base, v25/fixed\n"}
+,{"stream_name":"stdout","time":700.033501972,"data":"V26 waiting for v25/base, v25/fixed\n"}
+,{"stream_name":"stdout","time":730.024065712,"data":"V26 waiting for v25/base, v25/fixed\n"}
+,{"stream_name":"stdout","time":760.031596321,"data":"V26 waiting for v25/base, v25/fixed\n"}
+,{"stream_name":"stdout","time":790.026482593,"data":"v25/base exited 0\n"}
+,{"stream_name":"stdout","time":790.026542828,"data":"      | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":790.026550096,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":790.026555922,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":790.026560894,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":790.02656547,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":790.026570514,"data":"\n"}
+,{"stream_name":"stdout","time":790.026574781,"data":"Notes:\n"}
+,{"stream_name":"stdout","time":790.026578753,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":790.026583826,"data":"主干加载成功: FacebookAI/xlm-roberta-large | attn_implementation=sdpa\n"}
+,{"stream_name":"stdout","time":790.026588911,"data":"   口径自检 ✓ 有效 batch = 16×4 = 64 | 每轮批数 501 | 总更新步 504 | warmup 50 步（占 9.9%）\n"}
+,{"stream_name":"stdout","time":790.026593928,"data":"base: device=cuda; micro=16; accumulation=4; epochs=4; expected optimizer updates=504\n"}
+,{"stream_name":"stdout","time":790.026599266,"data":"{'loss': '2.633', 'grad_norm': '38.15', 'learning_rate': '1.76e-05', 'epoch': '0.3992'}\n"}
+,{"stream_name":"stdout","time":790.026604154,"data":"{'loss': '1.772', 'grad_norm': '19.75', 'learning_rate': '1.811e-05', 'epoch': '0.7984'}\n"}
+,{"stream_name":"stdout","time":790.026608879,"data":"warmup base: 1f3411796cce605990a47b5c42a4aceff2176d5ce4065785cfb9414a9967b18c\n"}
+,{"stream_name":"stdout","time":790.026613387,"data":"{'loss': '1.831', 'grad_norm': '35.13', 'learning_rate': '1.59e-05', 'epoch': '1.192'}\n"}
+,{"stream_name":"stdout","time":790.026617859,"data":"{'loss': '1.562', 'grad_norm': '35.56', 'learning_rate': '1.37e-05', 'epoch': '1.591'}\n"}
+,{"stream_name":"stdout","time":790.026622366,"data":"{'loss': '1.389', 'grad_norm': '30.36', 'learning_rate': '1.15e-05', 'epoch': '1.99'}\n"}
+,{"stream_name":"stdout","time":790.026627515,"data":"{'loss': '1.14', 'grad_norm': '29.14', 'learning_rate': '9.295e-06', 'epoch': '2.383'}\n"}
+,{"stream_name":"stdout","time":790.026632063,"data":"{'loss': '1.148', 'grad_norm': '21.52', 'learning_rate': '7.093e-06', 'epoch': '2.782'}\n"}
+,{"stream_name":"stdout","time":790.026636659,"data":"{'loss': '1.048', 'grad_norm': '24.03', 'learning_rate': '4.89e-06', 'epoch': '3.176'}\n"}
+,{"stream_name":"stdout","time":790.026641074,"data":"{'loss': '0.8184', 'grad_norm': '17.21', 'learning_rate': '2.687e-06', 'epoch': '3.575'}\n"}
+,{"stream_name":"stdout","time":790.026645897,"data":"{'loss': '0.8465', 'grad_norm': '22.85', 'learning_rate': '4.846e-07', 'epoch': '3.974'}\n"}
+,{"stream_name":"stdout","time":790.026650953,"data":"{'train_runtime': '636.7', 'train_samples_per_second': '50.35', 'train_steps_per_second': '0.792', 'train_loss': '1.413', 'epoch': '4'}\n"}
+,{"stream_name":"stdout","time":790.026656822,"data":"base: completed 504 updates; loss=1.412736; peak_GiB=6.80\n"}
+,{"stream_name":"stdout","time":790.026698214,"data":"\n"}
+,{"stream_name":"stdout","time":820.037087031,"data":"pilot/pilot started on T4 0\n"}
+,{"stream_name":"stdout","time":820.03840457,"data":"V26 waiting for v25/fixed, pilot/pilot\n"}
+,{"stream_name":"stdout","time":850.032780716,"data":"v25/fixed exited 0\n"}
+,{"stream_name":"stdout","time":850.032854549,"data":"head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":850.032862724,"data":"\n"}
+,{"stream_name":"stdout","time":850.032868512,"data":"Notes:\n"}
+,{"stream_name":"stdout","time":850.032874276,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":850.032880493,"data":"主干加载成功: FacebookAI/xlm-roberta-large | attn_implementation=sdpa\n"}
+,{"stream_name":"stdout","time":850.0328864,"data":"   口径自检 ✓ 有效 batch = 16×4 = 64 | 每轮批数 501 | 总更新步 504 | warmup 50 步（占 9.9%）\n"}
+,{"stream_name":"stdout","time":850.03289209,"data":"fixed: device=cuda; micro=16; accumulation=4; epochs=4; expected optimizer updates=504\n"}
+,{"stream_name":"stdout","time":850.03289716,"data":"{'loss': '2.633', 'grad_norm': '38.15', 'learning_rate': '1.76e-05', 'epoch': '0.3992'}\n"}
+,{"stream_name":"stdout","time":850.032904268,"data":"{'loss': '1.772', 'grad_norm': '19.75', 'learning_rate': '1.811e-05', 'epoch': '0.7984'}\n"}
+,{"stream_name":"stdout","time":850.032912907,"data":"warmup fixed: 1f3411796cce605990a47b5c42a4aceff2176d5ce4065785cfb9414a9967b18c\n"}
+,{"stream_name":"stdout","time":850.032916433,"data":"fixed: epoch 2, 126 pairs (126 unique), 63 high-high\n"}
+,{"stream_name":"stdout","time":850.032919777,"data":"{'loss': '1.925', 'grad_norm': '40.67', 'learning_rate': '1.59e-05', 'epoch': '1.192'}\n"}
+,{"stream_name":"stdout","time":850.032923196,"data":"{'loss': '1.724', 'grad_norm': '48.18', 'learning_rate': '1.37e-05', 'epoch': '1.591'}\n"}
+,{"stream_name":"stdout","time":850.03292655,"data":"{'loss': '1.482', 'grad_norm': '15.19', 'learning_rate': '1.15e-05', 'epoch': '1.99'}\n"}
+,{"stream_name":"stdout","time":850.03293001,"data":"fixed: epoch 3, 126 pairs (126 unique), 63 high-high\n"}
+,{"stream_name":"stdout","time":850.032933311,"data":"{'loss': '1.174', 'grad_norm': '25.92', 'learning_rate': '9.295e-06', 'epoch': '2.383'}\n"}
+,{"stream_name":"stdout","time":850.032936713,"data":"{'loss': '1.143', 'grad_norm': '27.73', 'learning_rate': '7.137e-06', 'epoch': '2.782'}\n"}
+,{"stream_name":"stdout","time":850.032940952,"data":"fixed: epoch 4, 126 pairs (126 unique), 63 high-high\n"}
+,{"stream_name":"stdout","time":850.032959279,"data":"{'loss': '1.039', 'grad_norm': '25.72', 'learning_rate': '4.934e-06', 'epoch': '3.176'}\n"}
+,{"stream_name":"stdout","time":850.032965322,"data":"{'loss': '0.8443', 'grad_norm': '25.32', 'learning_rate': '2.731e-06', 'epoch': '3.575'}\n"}
+,{"stream_name":"stdout","time":850.03297121,"data":"{'loss': '0.8422', 'grad_norm': '23.6', 'learning_rate': '5.286e-07', 'epoch': '3.974'}\n"}
+,{"stream_name":"stdout","time":850.032977153,"data":"{'train_runtime': '706.6', 'train_samples_per_second': '45.37', 'train_steps_per_second': '0.713', 'train_loss': '1.451', 'epoch': '4'}\n"}
+,{"stream_name":"stdout","time":850.032982425,"data":"fixed: completed 504 updates; loss=1.450998; peak_GiB=6.80\n"}
+,{"stream_name":"stdout","time":850.03298745,"data":"\n"}
+,{"stream_name":"stdout","time":880.040115025,"data":"v25/dynamic started on T4 1\n"}
+,{"stream_name":"stdout","time":880.042056543,"data":"V26 waiting for pilot/pilot, v25/dynamic\n"}
+,{"stream_name":"stdout","time":910.037237164,"data":"V26 waiting for pilot/pilot, v25/dynamic\n"}
+,{"stream_name":"stdout","time":940.045626426,"data":"V26 waiting for pilot/pilot, v25/dynamic\n"}
+,{"stream_name":"stdout","time":970.039474697,"data":"pilot/pilot exited 0\n"}
+,{"stream_name":"stdout","time":970.039550169,"data":"]\n"}
+,{"stream_name":"stdout","time":970.039557974,"data":"Loading weights:   0%|          | 1/398 [00:01\u003c08:43,  1.32s/it]\n"}
+,{"stream_name":"stdout","time":970.039563784,"data":"Loading weights:  20%|██        | 80/398 [00:01\u003c00:04, 75.61it/s]\n"}
+,{"stream_name":"stdout","time":970.039569986,"data":"Loading weights:  29%|██▉       | 116/398 [00:01\u003c00:03, 83.81it/s]\n"}
+,{"stream_name":"stdout","time":970.039575653,"data":"Loading weights:  35%|███▌      | 140/398 [00:02\u003c00:02, 86.91it/s]\n"}
+,{"stream_name":"stdout","time":970.039581508,"data":"Loading weights:  40%|███▉      | 159/398 [00:02\u003c00:02, 87.13it/s]\n"}
+,{"stream_name":"stdout","time":970.03958714,"data":"Loading weights:  44%|████▎     | 174/398 [00:02\u003c00:02, 89.65it/s]\n"}
+,{"stream_name":"stdout","time":970.039592418,"data":"Loading weights:  48%|████▊     | 190/398 [00:02\u003c00:02, 88.99it/s]\n"}
+,{"stream_name":"stdout","time":970.039597543,"data":"Loading weights:  51%|█████     | 202/398 [00:02\u003c00:02, 93.60it/s]\n"}
+,{"stream_name":"stdout","time":970.039602997,"data":"Loading weights:  54%|█████▍    | 214/398 [00:02\u003c00:01, 97.64it/s]\n"}
+,{"stream_name":"stdout","time":970.03960982,"data":"Loading weights:  57%|█████▋    | 226/398 [00:02\u003c00:01, 89.31it/s]\n"}
+,{"stream_name":"stdout","time":970.039618471,"data":"Loading weights:  62%|██████▏   | 245/398 [00:03\u003c00:01, 98.42it/s]\n"}
+,{"stream_name":"stdout","time":970.039621893,"data":"Loading weights:  64%|██████▍   | 256/398 [00:03\u003c00:01, 99.18it/s]\n"}
+,{"stream_name":"stdout","time":970.039625295,"data":"Loading weights:  67%|██████▋   | 267/398 [00:03\u003c00:01, 99.57it/s]\n"}
+,{"stream_name":"stdout","time":970.039628875,"data":"Loading weights:  70%|██████▉   | 278/398 [00:03\u003c00:01, 95.29it/s]\n"}
+,{"stream_name":"stdout","time":970.039632189,"data":"Loading weights:  73%|███████▎  | 289/398 [00:03\u003c00:01, 98.52it/s]\n"}
+,{"stream_name":"stdout","time":970.03963569,"data":"Loading weights:  75%|███████▌  | 300/398 [00:03\u003c00:01, 92.04it/s]\n"}
+,{"stream_name":"stdout","time":970.03963901,"data":"Loading weights:  79%|███████▊  | 313/398 [00:03\u003c00:00, 95.82it/s]\n"}
+,{"stream_name":"stdout","time":970.039657733,"data":"Loading weights:  83%|████████▎ | 330/398 [00:03\u003c00:00, 114.13it/s]\n"}
+,{"stream_name":"stdout","time":970.039663783,"data":"Loading weights:  86%|████████▌ | 342/398 [00:04\u003c00:00, 101.19it/s]\n"}
+,{"stream_name":"stdout","time":970.03966955,"data":"Loading weights:  89%|████████▉ | 355/398 [00:04\u003c00:00, 87.75it/s] \n"}
+,{"stream_name":"stdout","time":970.03967524,"data":"Loading weights:  94%|█████████▎| 373/398 [00:04\u003c00:00, 107.64it/s]\n"}
+,{"stream_name":"stdout","time":970.039681172,"data":"Loading weights:  97%|█████████▋| 385/398 [00:04\u003c00:00, 100.91it/s]\n"}
+,{"stream_name":"stdout","time":970.039687038,"data":"Loading weights: 100%|██████████| 398/398 [00:04\u003c00:00, 86.26it/s] \n"}
+,{"stream_name":"stdout","time":970.039692725,"data":"candidate evidence: 4/24\n"}
+,{"stream_name":"stdout","time":970.039700942,"data":"candidate evidence: 8/24\n"}
+,{"stream_name":"stdout","time":970.039720196,"data":"candidate evidence: 12/24\n"}
+,{"stream_name":"stdout","time":970.039724003,"data":"candidate evidence: 16/24\n"}
+,{"stream_name":"stdout","time":970.039727667,"data":"candidate evidence: 20/24\n"}
+,{"stream_name":"stdout","time":970.039731468,"data":"candidate evidence: 24/24\n"}
+,{"stream_name":"stdout","time":970.039735148,"data":"\n"}
+,{"stream_name":"stdout","time":1000.049183154,"data":"v25/plain started on T4 0\n"}
+,{"stream_name":"stdout","time":1000.050575629,"data":"V26 waiting for v25/dynamic, v25/plain\n"}
+,{"stream_name":"stdout","time":1030.043951489,"data":"V26 waiting for v25/dynamic, v25/plain\n"}
+,{"stream_name":"stdout","time":1060.052362092,"data":"V26 waiting for v25/dynamic, v25/plain\n"}
+,{"stream_name":"stdout","time":1090.046249157,"data":"V26 waiting for v25/dynamic, v25/plain\n"}
+,{"stream_name":"stdout","time":1120.054262942,"data":"V26 waiting for v25/dynamic, v25/plain\n"}
+,{"stream_name":"stdout","time":1150.048539335,"data":"V26 waiting for v25/dynamic, v25/plain\n"}
+,{"stream_name":"stdout","time":1180.057620012,"data":"V26 waiting for v25/dynamic, v25/plain\n"}
+,{"stream_name":"stdout","time":1210.051128016,"data":"V26 waiting for v25/dynamic, v25/plain\n"}
+,{"stream_name":"stdout","time":1240.059284446,"data":"V26 waiting for v25/dynamic, v25/plain\n"}
+,{"stream_name":"stdout","time":1270.053630233,"data":"V26 waiting for v25/dynamic, v25/plain\n"}
+,{"stream_name":"stdout","time":1300.061445018,"data":"V26 waiting for v25/dynamic, v25/plain\n"}
+,{"stream_name":"stdout","time":1330.05552409,"data":"V26 waiting for v25/dynamic, v25/plain\n"}
+,{"stream_name":"stdout","time":1360.064234474,"data":"V26 waiting for v25/dynamic, v25/plain\n"}
+,{"stream_name":"stdout","time":1390.057615496,"data":"V26 waiting for v25/dynamic, v25/plain\n"}
+,{"stream_name":"stdout","time":1420.068172786,"data":"V26 waiting for v25/dynamic, v25/plain\n"}
+,{"stream_name":"stdout","time":1450.059632367,"data":"V26 waiting for v25/dynamic, v25/plain\n"}
+,{"stream_name":"stdout","time":1480.07184591,"data":"V26 waiting for v25/dynamic, v25/plain\n"}
+,{"stream_name":"stdout","time":1510.061721762,"data":"V26 waiting for v25/dynamic, v25/plain\n"}
+,{"stream_name":"stdout","time":1540.070944794,"data":"V26 waiting for v25/dynamic, v25/plain\n"}
+,{"stream_name":"stdout","time":1570.070657617,"data":"V26 waiting for v25/dynamic, v25/plain\n"}
+,{"stream_name":"stdout","time":1600.075824306,"data":"V26 waiting for v25/dynamic, v25/plain\n"}
+,{"stream_name":"stdout","time":1630.06784459,"data":"V26 waiting for v25/dynamic, v25/plain\n"}
+,{"stream_name":"stdout","time":1660.074746935,"data":"v25/plain exited 0\n"}
+,{"stream_name":"stdout","time":1660.074820362,"data":"  | \n"}
+,{"stream_name":"stdout","time":1660.07483011,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stdout","time":1660.074835401,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":1660.074840857,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":1660.074846632,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":1660.074851416,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":1660.074855998,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":1660.074860824,"data":"\n"}
+,{"stream_name":"stdout","time":1660.07486528,"data":"Notes:\n"}
+,{"stream_name":"stdout","time":1660.074870458,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":1660.074886411,"data":"主干加载成功: FacebookAI/xlm-roberta-large | attn_implementation=sdpa\n"}
+,{"stream_name":"stdout","time":1660.074897447,"data":"   口径自检 ✓ 有效 batch = 16×4 = 64 | 每轮批数 501 | 总更新步 504 | warmup 50 步（占 9.9%）\n"}
+,{"stream_name":"stdout","time":1660.074902272,"data":"plain: device=cuda; micro=16; accumulation=4; epochs=4; expected optimizer updates=504\n"}
+,{"stream_name":"stdout","time":1660.074905888,"data":"{'loss': '2.843', 'grad_norm': '36.32', 'learning_rate': '1.76e-05', 'epoch': '0.3992'}\n"}
+,{"stream_name":"stdout","time":1660.07490979,"data":"{'loss': '1.715', 'grad_norm': '16.06', 'learning_rate': '1.806e-05', 'epoch': '0.7984'}\n"}
+,{"stream_name":"stdout","time":1660.074913995,"data":"{'loss': '1.507', 'grad_norm': '39.92', 'learning_rate': '1.586e-05', 'epoch': '1.192'}\n"}
+,{"stream_name":"stdout","time":1660.074918709,"data":"{'loss': '1.282', 'grad_norm': '57.5', 'learning_rate': '1.366e-05', 'epoch': '1.591'}\n"}
+,{"stream_name":"stdout","time":1660.074922778,"data":"{'loss': '1.202', 'grad_norm': '25.59', 'learning_rate': '1.145e-05', 'epoch': '1.99'}\n"}
+,{"stream_name":"stdout","time":1660.074926692,"data":"{'loss': '0.8417', 'grad_norm': '32.07', 'learning_rate': '9.251e-06', 'epoch': '2.383'}\n"}
+,{"stream_name":"stdout","time":1660.074931206,"data":"{'loss': '0.8356', 'grad_norm': '21.74', 'learning_rate': '7.048e-06', 'epoch': '2.782'}\n"}
+,{"stream_name":"stdout","time":1660.074935343,"data":"{'loss': '0.7434', 'grad_norm': '19.95', 'learning_rate': '4.846e-06', 'epoch': '3.176'}\n"}
+,{"stream_name":"stdout","time":1660.074939518,"data":"{'loss': '0.6094', 'grad_norm': '26.02', 'learning_rate': '2.643e-06', 'epoch': '3.575'}\n"}
+,{"stream_name":"stdout","time":1660.074943734,"data":"{'loss': '0.601', 'grad_norm': '13.43', 'learning_rate': '4.405e-07', 'epoch': '3.974'}\n"}
+,{"stream_name":"stdout","time":1660.07494811,"data":"{'train_runtime': '577.4', 'train_samples_per_second': '55.52', 'train_steps_per_second': '0.873', 'train_loss': '1.212', 'epoch': '4'}\n"}
+,{"stream_name":"stdout","time":1660.07495264,"data":"plain: completed 504 updates; loss=1.212110; peak_GiB=6.54\n"}
+,{"stream_name":"stdout","time":1660.07495682,"data":"\n"}
+,{"stream_name":"stdout","time":1690.07192374,"data":"v25/seed43 started on T4 0\n"}
+,{"stream_name":"stdout","time":1690.072892663,"data":"v25/dynamic exited 0\n"}
+,{"stream_name":"stdout","time":1690.072941983,"data":"              | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":1690.072948241,"data":"\n"}
+,{"stream_name":"stdout","time":1690.072952799,"data":"Notes:\n"}
+,{"stream_name":"stdout","time":1690.072956482,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":1690.07296092,"data":"主干加载成功: FacebookAI/xlm-roberta-large | attn_implementation=sdpa\n"}
+,{"stream_name":"stdout","time":1690.072965479,"data":"   口径自检 ✓ 有效 batch = 16×4 = 64 | 每轮批数 501 | 总更新步 504 | warmup 50 步（占 9.9%）\n"}
+,{"stream_name":"stdout","time":1690.072969938,"data":"dynamic: device=cuda; micro=16; accumulation=4; epochs=4; expected optimizer updates=504\n"}
+,{"stream_name":"stdout","time":1690.072974403,"data":"{'loss': '2.633', 'grad_norm': '38.15', 'learning_rate': '1.76e-05', 'epoch': '0.3992'}\n"}
+,{"stream_name":"stdout","time":1690.072978354,"data":"{'loss': '1.772', 'grad_norm': '19.75', 'learning_rate': '1.811e-05', 'epoch': '0.7984'}\n"}
+,{"stream_name":"stdout","time":1690.072982791,"data":"warmup dynamic: 1f3411796cce605990a47b5c42a4aceff2176d5ce4065785cfb9414a9967b18c\n"}
+,{"stream_name":"stdout","time":1690.072999776,"data":"dynamic: epoch 2, 126 pairs (126 unique), 63 high-high\n"}
+,{"stream_name":"stdout","time":1690.073003792,"data":"{'loss': '1.925', 'grad_norm': '40.67', 'learning_rate': '1.59e-05', 'epoch': '1.192'}\n"}
+,{"stream_name":"stdout","time":1690.073007774,"data":"{'loss': '1.724', 'grad_norm': '48.18', 'learning_rate': '1.37e-05', 'epoch': '1.591'}\n"}
+,{"stream_name":"stdout","time":1690.073011678,"data":"{'loss': '1.482', 'grad_norm': '15.19', 'learning_rate': '1.15e-05', 'epoch': '1.99'}\n"}
+,{"stream_name":"stdout","time":1690.073015947,"data":"dynamic: epoch 3, 126 pairs (126 unique), 63 high-high\n"}
+,{"stream_name":"stdout","time":1690.073020459,"data":"{'loss': '1.253', 'grad_norm': '36.81', 'learning_rate': '9.295e-06', 'epoch': '2.383'}\n"}
+,{"stream_name":"stdout","time":1690.073024552,"data":"{'loss': '1.151', 'grad_norm': '20', 'learning_rate': '7.093e-06', 'epoch': '2.782'}\n"}
+,{"stream_name":"stdout","time":1690.073028456,"data":"dynamic: epoch 4, 126 pairs (126 unique), 63 high-high\n"}
+,{"stream_name":"stdout","time":1690.073032449,"data":"{'loss': '1.093', 'grad_norm': '33.84', 'learning_rate': '4.89e-06', 'epoch': '3.176'}\n"}
+,{"stream_name":"stdout","time":1690.073036992,"data":"{'loss': '0.9053', 'grad_norm': '22.02', 'learning_rate': '2.687e-06', 'epoch': '3.575'}\n"}
+,{"stream_name":"stdout","time":1690.073040911,"data":"{'loss': '0.9358', 'grad_norm': '22.92', 'learning_rate': '4.846e-07', 'epoch': '3.974'}\n"}
+,{"stream_name":"stdout","time":1690.073044936,"data":"{'train_runtime': '739.5', 'train_samples_per_second': '43.35', 'train_steps_per_second': '0.682', 'train_loss': '1.481', 'epoch': '4'}\n"}
+,{"stream_name":"stdout","time":1690.073049469,"data":"dynamic: completed 504 updates; loss=1.480981; peak_GiB=6.80\n"}
+,{"stream_name":"stdout","time":1690.073053533,"data":"\n"}
+,{"stream_name":"stdout","time":1720.084959117,"data":"v24/base started on T4 1\n"}
+,{"stream_name":"stdout","time":1720.086283598,"data":"V26 waiting for v25/seed43, v24/base\n"}
+,{"stream_name":"stdout","time":1750.080379468,"data":"V26 waiting for v25/seed43, v24/base\n"}
+,{"stream_name":"stdout","time":1780.235080124,"data":"V26 waiting for v25/seed43, v24/base\n"}
+,{"stream_name":"stdout","time":1810.084523223,"data":"V26 waiting for v25/seed43, v24/base\n"}
+,{"stream_name":"stdout","time":1840.093736264,"data":"V26 waiting for v25/seed43, v24/base\n"}
+,{"stream_name":"stdout","time":1870.086863373,"data":"V26 waiting for v25/seed43, v24/base\n"}
+,{"stream_name":"stdout","time":1900.096719776,"data":"V26 waiting for v25/seed43, v24/base\n"}
+,{"stream_name":"stdout","time":1930.08860427,"data":"V26 waiting for v25/seed43, v24/base\n"}
+,{"stream_name":"stdout","time":1960.097894981,"data":"V26 waiting for v25/seed43, v24/base\n"}
+,{"stream_name":"stdout","time":1990.090866205,"data":"V26 waiting for v25/seed43, v24/base\n"}
+,{"stream_name":"stdout","time":2020.10227608,"data":"V26 waiting for v25/seed43, v24/base\n"}
+,{"stream_name":"stdout","time":2050.094566172,"data":"V26 waiting for v25/seed43, v24/base\n"}
+,{"stream_name":"stdout","time":2080.105121893,"data":"V26 waiting for v25/seed43, v24/base\n"}
+,{"stream_name":"stdout","time":2110.096225269,"data":"V26 waiting for v25/seed43, v24/base\n"}
+,{"stream_name":"stdout","time":2140.109500349,"data":"V26 waiting for v25/seed43, v24/base\n"}
+,{"stream_name":"stdout","time":2170.098551687,"data":"V26 waiting for v25/seed43, v24/base\n"}
+,{"stream_name":"stdout","time":2200.108947801,"data":"V26 waiting for v25/seed43, v24/base\n"}
+,{"stream_name":"stdout","time":2230.100534016,"data":"V26 waiting for v25/seed43, v24/base\n"}
+,{"stream_name":"stdout","time":2260.109496994,"data":"V26 waiting for v25/seed43, v24/base\n"}
+,{"stream_name":"stdout","time":2290.102314516,"data":"V26 waiting for v25/seed43, v24/base\n"}
+,{"stream_name":"stdout","time":2320.112703697,"data":"V26 waiting for v25/seed43, v24/base\n"}
+,{"stream_name":"stdout","time":2350.104870264,"data":"v25/seed43 exited 0\n"}
+,{"stream_name":"stdout","time":2350.10493776,"data":" \n"}
+,{"stream_name":"stdout","time":2350.10494504,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stdout","time":2350.104950222,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":2350.104954766,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":2350.104959531,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":2350.104964486,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":2350.104968545,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":2350.104973044,"data":"\n"}
+,{"stream_name":"stdout","time":2350.104977776,"data":"Notes:\n"}
+,{"stream_name":"stdout","time":2350.104982599,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":2350.104988566,"data":"主干加载成功: FacebookAI/xlm-roberta-large | attn_implementation=sdpa\n"}
+,{"stream_name":"stdout","time":2350.104993607,"data":"   口径自检 ✓ 有效 batch = 16×4 = 64 | 每轮批数 501 | 总更新步 504 | warmup 50 步（占 9.9%）\n"}
+,{"stream_name":"stdout","time":2350.104998432,"data":"seed43: device=cuda; micro=16; accumulation=4; epochs=4; expected optimizer updates=504\n"}
+,{"stream_name":"stdout","time":2350.105002704,"data":"{'loss': '3.206', 'grad_norm': '20.29', 'learning_rate': '1.76e-05', 'epoch': '0.3992'}\n"}
+,{"stream_name":"stdout","time":2350.105007155,"data":"{'loss': '1.753', 'grad_norm': '68.36', 'learning_rate': '1.806e-05', 'epoch': '0.7984'}\n"}
+,{"stream_name":"stdout","time":2350.105012059,"data":"{'loss': '1.535', 'grad_norm': '31.87', 'learning_rate': '1.586e-05', 'epoch': '1.192'}\n"}
+,{"stream_name":"stdout","time":2350.105016512,"data":"{'loss': '1.248', 'grad_norm': '25.23', 'learning_rate': '1.366e-05', 'epoch': '1.591'}\n"}
+,{"stream_name":"stdout","time":2350.105021151,"data":"{'loss': '1.192', 'grad_norm': '26.03', 'learning_rate': '1.145e-05', 'epoch': '1.99'}\n"}
+,{"stream_name":"stdout","time":2350.10502649,"data":"{'loss': '0.9171', 'grad_norm': '26.36', 'learning_rate': '9.251e-06', 'epoch': '2.383'}\n"}
+,{"stream_name":"stdout","time":2350.105032924,"data":"{'loss': '0.8852', 'grad_norm': '33.58', 'learning_rate': '7.093e-06', 'epoch': '2.782'}\n"}
+,{"stream_name":"stdout","time":2350.105038343,"data":"{'loss': '0.7412', 'grad_norm': '34.77', 'learning_rate': '4.89e-06', 'epoch': '3.176'}\n"}
+,{"stream_name":"stdout","time":2350.105043138,"data":"{'loss': '0.6688', 'grad_norm': '38.18', 'learning_rate': '2.687e-06', 'epoch': '3.575'}\n"}
+,{"stream_name":"stdout","time":2350.105047972,"data":"{'loss': '0.6845', 'grad_norm': '40.24', 'learning_rate': '4.846e-07', 'epoch': '3.974'}\n"}
+,{"stream_name":"stdout","time":2350.105053074,"data":"{'train_runtime': '581.2', 'train_samples_per_second': '55.16', 'train_steps_per_second': '0.867', 'train_loss': '1.278', 'epoch': '4'}\n"}
+,{"stream_name":"stdout","time":2350.105058191,"data":"seed43: completed 504 updates; loss=1.278467; peak_GiB=6.55\n"}
+,{"stream_name":"stdout","time":2350.105062855,"data":"\n"}
+,{"stream_name":"stdout","time":2380.118937952,"data":"v24/fixed started on T4 0\n"}
+,{"stream_name":"stdout","time":2380.120288804,"data":"V26 waiting for v24/base, v24/fixed\n"}
+,{"stream_name":"stdout","time":2410.109196857,"data":"V26 waiting for v24/base, v24/fixed\n"}
+,{"stream_name":"stdout","time":2440.120766245,"data":"V26 waiting for v24/base, v24/fixed\n"}
+,{"stream_name":"stdout","time":2470.111474877,"data":"v24/base exited 0\n"}
+,{"stream_name":"stdout","time":2470.111520012,"data":"  | Status     |  | \n"}
+,{"stream_name":"stdout","time":2470.111525416,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stdout","time":2470.111529898,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":2470.111534261,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":2470.111538487,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":2470.11154268,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":2470.111546825,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":2470.11155095,"data":"\n"}
+,{"stream_name":"stdout","time":2470.111555015,"data":"Notes:\n"}
+,{"stream_name":"stdout","time":2470.111559175,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":2470.111564225,"data":"主干加载成功: FacebookAI/xlm-roberta-large | attn_implementation=sdpa\n"}
+,{"stream_name":"stdout","time":2470.11156941,"data":"   口径自检 ✓ 有效 batch = 16×4 = 64 | 每轮批数 492 | 总更新步 492 | warmup 49 步（占 10.0%）\n"}
+,{"stream_name":"stdout","time":2470.111574409,"data":"base: device=cuda; micro=16; accumulation=4; epochs=4; expected optimizer updates=492\n"}
+,{"stream_name":"stdout","time":2470.111578768,"data":"{'loss': '2.559', 'grad_norm': '33.32', 'learning_rate': '1.796e-05', 'epoch': '0.4065'}\n"}
+,{"stream_name":"stdout","time":2470.111583128,"data":"{'loss': '1.923', 'grad_norm': '21.42', 'learning_rate': '1.801e-05', 'epoch': '0.813'}\n"}
+,{"stream_name":"stdout","time":2470.111587665,"data":"warmup base: 04af9e35977f224166171641d53237cdd414ee37e550eb0c008c37c0f4a2f3d9\n"}
+,{"stream_name":"stdout","time":2470.111592335,"data":"{'loss': '1.79', 'grad_norm': '42.08', 'learning_rate': '1.576e-05', 'epoch': '1.22'}\n"}
+,{"stream_name":"stdout","time":2470.111596768,"data":"{'loss': '1.597', 'grad_norm': '31.92', 'learning_rate': '1.35e-05', 'epoch': '1.626'}\n"}
+,{"stream_name":"stdout","time":2470.111601086,"data":"{'loss': '1.221', 'grad_norm': '31.32', 'learning_rate': '1.124e-05', 'epoch': '2.033'}\n"}
+,{"stream_name":"stdout","time":2470.111605357,"data":"{'loss': '1.238', 'grad_norm': '38.54', 'learning_rate': '8.984e-06', 'epoch': '2.439'}\n"}
+,{"stream_name":"stdout","time":2470.111609683,"data":"{'loss': '0.9948', 'grad_norm': '41.18', 'learning_rate': '6.727e-06', 'epoch': '2.846'}\n"}
+,{"stream_name":"stdout","time":2470.111613995,"data":"{'loss': '0.8933', 'grad_norm': '40.28', 'learning_rate': '4.47e-06', 'epoch': '3.252'}\n"}
+,{"stream_name":"stdout","time":2470.111618297,"data":"{'loss': '0.8611', 'grad_norm': '41.23', 'learning_rate': '2.212e-06', 'epoch': '3.659'}\n"}
+,{"stream_name":"stdout","time":2470.11162264,"data":"{'train_runtime': '660', 'train_samples_per_second': '47.69', 'train_steps_per_second': '0.745', 'train_loss': '1.395', 'epoch': '4'}\n"}
+,{"stream_name":"stdout","time":2470.11162718,"data":"base: completed 492 updates; loss=1.394567; peak_GiB=6.80\n"}
+,{"stream_name":"stdout","time":2470.111631421,"data":"\n"}
+,{"stream_name":"stdout","time":2500.125941766,"data":"v24/dynamic started on T4 1\n"}
+,{"stream_name":"stdout","time":2500.126991107,"data":"V26 waiting for v24/fixed, v24/dynamic\n"}
+,{"stream_name":"stdout","time":2530.116143952,"data":"V26 waiting for v24/fixed, v24/dynamic\n"}
+,{"stream_name":"stdout","time":2560.127368134,"data":"V26 waiting for v24/fixed, v24/dynamic\n"}
+,{"stream_name":"stdout","time":2590.118285756,"data":"V26 waiting for v24/fixed, v24/dynamic\n"}
+,{"stream_name":"stdout","time":2620.132026685,"data":"V26 waiting for v24/fixed, v24/dynamic\n"}
+,{"stream_name":"stdout","time":2650.122552637,"data":"V26 waiting for v24/fixed, v24/dynamic\n"}
+,{"stream_name":"stdout","time":2680.133413983,"data":"V26 waiting for v24/fixed, v24/dynamic\n"}
+,{"stream_name":"stdout","time":2710.124377157,"data":"V26 waiting for v24/fixed, v24/dynamic\n"}
+,{"stream_name":"stdout","time":2740.137313537,"data":"V26 waiting for v24/fixed, v24/dynamic\n"}
+,{"stream_name":"stdout","time":2770.126989218,"data":"V26 waiting for v24/fixed, v24/dynamic\n"}
+,{"stream_name":"stdout","time":2800.137666936,"data":"V26 waiting for v24/fixed, v24/dynamic\n"}
+,{"stream_name":"stdout","time":2830.129299275,"data":"V26 waiting for v24/fixed, v24/dynamic\n"}
+,{"stream_name":"stdout","time":2860.150391453,"data":"V26 waiting for v24/fixed, v24/dynamic\n"}
+,{"stream_name":"stdout","time":2890.136315551,"data":"V26 waiting for v24/fixed, v24/dynamic\n"}
+,{"stream_name":"stdout","time":2920.149159409,"data":"V26 waiting for v24/fixed, v24/dynamic\n"}
+,{"stream_name":"stdout","time":2950.138684113,"data":"V26 waiting for v24/fixed, v24/dynamic\n"}
+,{"stream_name":"stdout","time":2980.157126485,"data":"V26 waiting for v24/fixed, v24/dynamic\n"}
+,{"stream_name":"stdout","time":3010.142899797,"data":"V26 waiting for v24/fixed, v24/dynamic\n"}
+,{"stream_name":"stdout","time":3040.154251531,"data":"V26 waiting for v24/fixed, v24/dynamic\n"}
+,{"stream_name":"stdout","time":3070.144707806,"data":"V26 waiting for v24/fixed, v24/dynamic\n"}
+,{"stream_name":"stdout","time":3100.162203177,"data":"V26 waiting for v24/fixed, v24/dynamic\n"}
+,{"stream_name":"stdout","time":3130.146887724,"data":"v24/fixed exited 0\n"}
+,{"stream_name":"stdout","time":3130.146926496,"data":"ad.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":3130.146932092,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":3130.146936815,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":3130.146941388,"data":"\n"}
+,{"stream_name":"stdout","time":3130.146945885,"data":"Notes:\n"}
+,{"stream_name":"stdout","time":3130.146950481,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":3130.146955731,"data":"主干加载成功: FacebookAI/xlm-roberta-large | attn_implementation=sdpa\n"}
+,{"stream_name":"stdout","time":3130.146961353,"data":"   口径自检 ✓ 有效 batch = 16×4 = 64 | 每轮批数 492 | 总更新步 492 | warmup 49 步（占 10.0%）\n"}
+,{"stream_name":"stdout","time":3130.146966422,"data":"fixed: device=cuda; micro=16; accumulation=4; epochs=4; expected optimizer updates=492\n"}
+,{"stream_name":"stdout","time":3130.146971149,"data":"{'loss': '2.559', 'grad_norm': '33.32', 'learning_rate': '1.796e-05', 'epoch': '0.4065'}\n"}
+,{"stream_name":"stdout","time":3130.146975688,"data":"{'loss': '1.923', 'grad_norm': '21.42', 'learning_rate': '1.801e-05', 'epoch': '0.813'}\n"}
+,{"stream_name":"stdout","time":3130.146980334,"data":"warmup fixed: 04af9e35977f224166171641d53237cdd414ee37e550eb0c008c37c0f4a2f3d9\n"}
+,{"stream_name":"stdout","time":3130.146985032,"data":"fixed: epoch 2, 123 pairs (123 unique), 61 high-high\n"}
+,{"stream_name":"stdout","time":3130.14698956,"data":"{'loss': '1.86', 'grad_norm': '26.01', 'learning_rate': '1.576e-05', 'epoch': '1.22'}\n"}
+,{"stream_name":"stdout","time":3130.147007713,"data":"{'loss': '1.64', 'grad_norm': '32.6', 'learning_rate': '1.35e-05', 'epoch': '1.626'}\n"}
+,{"stream_name":"stdout","time":3130.147011678,"data":"fixed: epoch 3, 123 pairs (123 unique), 61 high-high\n"}
+,{"stream_name":"stdout","time":3130.147015216,"data":"{'loss': '1.249', 'grad_norm': '26.62', 'learning_rate': '1.124e-05', 'epoch': '2.033'}\n"}
+,{"stream_name":"stdout","time":3130.147018853,"data":"{'loss': '1.195', 'grad_norm': '39.19', 'learning_rate': '8.984e-06', 'epoch': '2.439'}\n"}
+,{"stream_name":"stdout","time":3130.147022402,"data":"{'loss': '1.021', 'grad_norm': '24.19', 'learning_rate': '6.727e-06', 'epoch': '2.846'}\n"}
+,{"stream_name":"stdout","time":3130.14702601,"data":"fixed: epoch 4, 123 pairs (123 unique), 61 high-high\n"}
+,{"stream_name":"stdout","time":3130.14702953,"data":"{'loss': '0.9026', 'grad_norm': '20.96', 'learning_rate': '4.47e-06', 'epoch': '3.252'}\n"}
+,{"stream_name":"stdout","time":3130.147033199,"data":"{'loss': '0.8485', 'grad_norm': '41.81', 'learning_rate': '2.212e-06', 'epoch': '3.659'}\n"}
+,{"stream_name":"stdout","time":3130.147036943,"data":"{'train_runtime': '662.7', 'train_samples_per_second': '47.49', 'train_steps_per_second': '0.742', 'train_loss': '1.405', 'epoch': '4'}\n"}
+,{"stream_name":"stdout","time":3130.147041084,"data":"fixed: completed 492 updates; loss=1.405369; peak_GiB=6.80\n"}
+,{"stream_name":"stdout","time":3130.147044688,"data":"\n"}
+,{"stream_name":"stdout","time":3160.162869356,"data":"v24/plain started on T4 0\n"}
+,{"stream_name":"stdout","time":3160.163560381,"data":"V26 waiting for v24/dynamic, v24/plain\n"}
+,{"stream_name":"stdout","time":3190.153683434,"data":"V26 waiting for v24/dynamic, v24/plain\n"}
+,{"stream_name":"stdout","time":3220.165817706,"data":"V26 waiting for v24/dynamic, v24/plain\n"}
+,{"stream_name":"stdout","time":3250.156571237,"data":"V26 waiting for v24/dynamic, v24/plain\n"}
+,{"stream_name":"stdout","time":3280.165048216,"data":"V26 waiting for v24/dynamic, v24/plain\n"}
+,{"stream_name":"stdout","time":3310.15965239,"data":"v24/dynamic exited 0\n"}
+,{"stream_name":"stdout","time":3310.15968981,"data":"rm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":3310.159695296,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":3310.159699403,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":3310.159718657,"data":"\n"}
+,{"stream_name":"stdout","time":3310.159724048,"data":"Notes:\n"}
+,{"stream_name":"stdout","time":3310.159729538,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":3310.159735471,"data":"主干加载成功: FacebookAI/xlm-roberta-large | attn_implementation=sdpa\n"}
+,{"stream_name":"stdout","time":3310.159741085,"data":"   口径自检 ✓ 有效 batch = 16×4 = 64 | 每轮批数 492 | 总更新步 492 | warmup 49 步（占 10.0%）\n"}
+,{"stream_name":"stdout","time":3310.159746171,"data":"dynamic: device=cuda; micro=16; accumulation=4; epochs=4; expected optimizer updates=492\n"}
+,{"stream_name":"stdout","time":3310.159750864,"data":"{'loss': '2.559', 'grad_norm': '33.32', 'learning_rate': '1.796e-05', 'epoch': '0.4065'}\n"}
+,{"stream_name":"stdout","time":3310.159755466,"data":"{'loss': '1.923', 'grad_norm': '21.42', 'learning_rate': '1.801e-05', 'epoch': '0.813'}\n"}
+,{"stream_name":"stdout","time":3310.159760202,"data":"warmup dynamic: 04af9e35977f224166171641d53237cdd414ee37e550eb0c008c37c0f4a2f3d9\n"}
+,{"stream_name":"stdout","time":3310.159770824,"data":"dynamic: epoch 2, 123 pairs (123 unique), 61 high-high\n"}
+,{"stream_name":"stdout","time":3310.15981562,"data":"{'loss': '1.86', 'grad_norm': '26.01', 'learning_rate': '1.576e-05', 'epoch': '1.22'}\n"}
+,{"stream_name":"stdout","time":3310.159822139,"data":"{'loss': '1.64', 'grad_norm': '32.6', 'learning_rate': '1.35e-05', 'epoch': '1.626'}\n"}
+,{"stream_name":"stdout","time":3310.159825987,"data":"dynamic: epoch 3, 123 pairs (123 unique), 61 high-high\n"}
+,{"stream_name":"stdout","time":3310.159829725,"data":"{'loss': '1.259', 'grad_norm': '29.57', 'learning_rate': '1.124e-05', 'epoch': '2.033'}\n"}
+,{"stream_name":"stdout","time":3310.15983331,"data":"{'loss': '1.255', 'grad_norm': '48.72', 'learning_rate': '8.984e-06', 'epoch': '2.439'}\n"}
+,{"stream_name":"stdout","time":3310.159836753,"data":"{'loss': '1.034', 'grad_norm': '29.89', 'learning_rate': '6.727e-06', 'epoch': '2.846'}\n"}
+,{"stream_name":"stdout","time":3310.15984038,"data":"dynamic: epoch 4, 123 pairs (123 unique), 61 high-high\n"}
+,{"stream_name":"stdout","time":3310.159843904,"data":"{'loss': '0.9789', 'grad_norm': '33.81', 'learning_rate': '4.47e-06', 'epoch': '3.252'}\n"}
+,{"stream_name":"stdout","time":3310.159847464,"data":"{'loss': '0.924', 'grad_norm': '37.01', 'learning_rate': '2.212e-06', 'epoch': '3.659'}\n"}
+,{"stream_name":"stdout","time":3310.15985111,"data":"{'train_runtime': '726.4', 'train_samples_per_second': '43.33', 'train_steps_per_second': '0.677', 'train_loss': '1.435', 'epoch': '4'}\n"}
+,{"stream_name":"stdout","time":3310.15985499,"data":"dynamic: completed 492 updates; loss=1.434966; peak_GiB=6.80\n"}
+,{"stream_name":"stdout","time":3310.159863976,"data":"\n"}
+,{"stream_name":"stdout","time":3340.174980045,"data":"v24/seed43 started on T4 1\n"}
+,{"stream_name":"stdout","time":3340.176614926,"data":"V26 waiting for v24/plain, v24/seed43\n"}
+,{"stream_name":"stdout","time":3370.163321117,"data":"V26 waiting for v24/plain, v24/seed43\n"}
+,{"stream_name":"stdout","time":3400.17219609,"data":"V26 waiting for v24/plain, v24/seed43\n"}
+,{"stream_name":"stdout","time":3430.165266856,"data":"V26 waiting for v24/plain, v24/seed43\n"}
+,{"stream_name":"stdout","time":3460.17771969,"data":"V26 waiting for v24/plain, v24/seed43\n"}
+,{"stream_name":"stdout","time":3490.167310827,"data":"V26 waiting for v24/plain, v24/seed43\n"}
+,{"stream_name":"stdout","time":3520.180201406,"data":"V26 waiting for v24/plain, v24/seed43\n"}
+,{"stream_name":"stdout","time":3550.170199042,"data":"V26 waiting for v24/plain, v24/seed43\n"}
+,{"stream_name":"stdout","time":3580.182965962,"data":"V26 waiting for v24/plain, v24/seed43\n"}
+,{"stream_name":"stdout","time":3610.171395652,"data":"V26 waiting for v24/plain, v24/seed43\n"}
+,{"stream_name":"stdout","time":3640.183956072,"data":"V26 waiting for v24/plain, v24/seed43\n"}
+,{"stream_name":"stdout","time":3670.173301962,"data":"V26 waiting for v24/plain, v24/seed43\n"}
+,{"stream_name":"stdout","time":3700.193885607,"data":"V26 waiting for v24/plain, v24/seed43\n"}
+,{"stream_name":"stdout","time":3730.179047501,"data":"V26 waiting for v24/plain, v24/seed43\n"}
+,{"stream_name":"stdout","time":3760.198500794,"data":"V26 waiting for v24/plain, v24/seed43\n"}
+,{"stream_name":"stdout","time":3790.181689622,"data":"v24/plain exited 0\n"}
+,{"stream_name":"stdout","time":3790.181726448,"data":"large/snapshots/c23d21b0620b635a76227c604d44e43a9f0ee389\n"}
+,{"stream_name":"stdout","time":3790.181732506,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stdout","time":3790.181737404,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stdout","time":3790.181747814,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":3790.181763257,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":3790.18176581,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":3790.181768161,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":3790.181770492,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":3790.181808211,"data":"\n"}
+,{"stream_name":"stdout","time":3790.181812593,"data":"Notes:\n"}
+,{"stream_name":"stdout","time":3790.181816568,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":3790.181820787,"data":"主干加载成功: FacebookAI/xlm-roberta-large | attn_implementation=sdpa\n"}
+,{"stream_name":"stdout","time":3790.181825153,"data":"   口径自检 ✓ 有效 batch = 16×4 = 64 | 每轮批数 492 | 总更新步 492 | warmup 49 步（占 10.0%）\n"}
+,{"stream_name":"stdout","time":3790.181829132,"data":"plain: device=cuda; micro=16; accumulation=4; epochs=4; expected optimizer updates=492\n"}
+,{"stream_name":"stdout","time":3790.181832907,"data":"{'loss': '2.873', 'grad_norm': '20.3', 'learning_rate': '1.755e-05', 'epoch': '0.4065'}\n"}
+,{"stream_name":"stdout","time":3790.181836508,"data":"{'loss': '1.824', 'grad_norm': '30.67', 'learning_rate': '1.801e-05', 'epoch': '0.813'}\n"}
+,{"stream_name":"stdout","time":3790.181840136,"data":"{'loss': '1.53', 'grad_norm': '28.76', 'learning_rate': '1.576e-05', 'epoch': '1.22'}\n"}
+,{"stream_name":"stdout","time":3790.18184373,"data":"{'loss': '1.297', 'grad_norm': '31.57', 'learning_rate': '1.35e-05', 'epoch': '1.626'}\n"}
+,{"stream_name":"stdout","time":3790.181847354,"data":"{'loss': '1.113', 'grad_norm': '30.88', 'learning_rate': '1.124e-05', 'epoch': '2.033'}\n"}
+,{"stream_name":"stdout","time":3790.181850924,"data":"{'loss': '0.9144', 'grad_norm': '40.31', 'learning_rate': '8.984e-06', 'epoch': '2.439'}\n"}
+,{"stream_name":"stdout","time":3790.181854579,"data":"{'loss': '0.8619', 'grad_norm': '31.94', 'learning_rate': '6.727e-06', 'epoch': '2.846'}\n"}
+,{"stream_name":"stdout","time":3790.181858172,"data":"{'loss': '0.729', 'grad_norm': '32', 'learning_rate': '4.47e-06', 'epoch': '3.252'}\n"}
+,{"stream_name":"stdout","time":3790.181867103,"data":"{'loss': '0.6547', 'grad_norm': '25.52', 'learning_rate': '2.212e-06', 'epoch': '3.659'}\n"}
+,{"stream_name":"stdout","time":3790.181870382,"data":"{'train_runtime': '568', 'train_samples_per_second': '55.42', 'train_steps_per_second': '0.866', 'train_loss': '1.25', 'epoch': '4'}\n"}
+,{"stream_name":"stdout","time":3790.181872966,"data":"plain: completed 492 updates; loss=1.250129; peak_GiB=6.55\n"}
+,{"stream_name":"stdout","time":3790.18187539,"data":"\n"}
+,{"stream_name":"stdout","time":3790.182556286,"data":"V26 waiting for v24/seed43\n"}
+,{"stream_name":"stdout","time":3820.191006836,"data":"V26 waiting for v24/seed43\n"}
+,{"stream_name":"stdout","time":3850.184639046,"data":"V26 waiting for v24/seed43\n"}
+,{"stream_name":"stdout","time":3880.192883998,"data":"V26 waiting for v24/seed43\n"}
+,{"stream_name":"stdout","time":3910.18613511,"data":"V26 waiting for v24/seed43\n"}
+,{"stream_name":"stdout","time":3940.199759005,"data":"V26 waiting for v24/seed43\n"}
+,{"stream_name":"stdout","time":3970.188083117,"data":"V26 waiting for v24/seed43\n"}
+,{"stream_name":"stdout","time":4000.199296842,"data":"v24/seed43 exited 0\n"}
+,{"stream_name":"stdout","time":4000.19932914,"data":"hots/c23d21b0620b635a76227c604d44e43a9f0ee389\n"}
+,{"stream_name":"stdout","time":4000.199353235,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stdout","time":4000.199372835,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stdout","time":4000.199377338,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":4000.199382259,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":4000.199394691,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":4000.199398776,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":4000.199402711,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":4000.199406317,"data":"\n"}
+,{"stream_name":"stdout","time":4000.199410142,"data":"Notes:\n"}
+,{"stream_name":"stdout","time":4000.199414433,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":4000.199419302,"data":"主干加载成功: FacebookAI/xlm-roberta-large | attn_implementation=sdpa\n"}
+,{"stream_name":"stdout","time":4000.199424825,"data":"   口径自检 ✓ 有效 batch = 16×4 = 64 | 每轮批数 492 | 总更新步 492 | warmup 49 步（占 10.0%）\n"}
+,{"stream_name":"stdout","time":4000.199429815,"data":"seed43: device=cuda; micro=16; accumulation=4; epochs=4; expected optimizer updates=492\n"}
+,{"stream_name":"stdout","time":4000.199434263,"data":"{'loss': '2.917', 'grad_norm': '33.89', 'learning_rate': '1.796e-05', 'epoch': '0.4065'}\n"}
+,{"stream_name":"stdout","time":4000.199438451,"data":"{'loss': '1.943', 'grad_norm': '33.09', 'learning_rate': '1.797e-05', 'epoch': '0.813'}\n"}
+,{"stream_name":"stdout","time":4000.199443002,"data":"{'loss': '1.483', 'grad_norm': '42.88', 'learning_rate': '1.571e-05', 'epoch': '1.22'}\n"}
+,{"stream_name":"stdout","time":4000.199447022,"data":"{'loss': '1.304', 'grad_norm': '63.63', 'learning_rate': '1.345e-05', 'epoch': '1.626'}\n"}
+,{"stream_name":"stdout","time":4000.199451038,"data":"{'loss': '1.076', 'grad_norm': '55.34', 'learning_rate': '1.124e-05', 'epoch': '2.033'}\n"}
+,{"stream_name":"stdout","time":4000.199455239,"data":"{'loss': '0.8775', 'grad_norm': '19.04', 'learning_rate': '8.984e-06', 'epoch': '2.439'}\n"}
+,{"stream_name":"stdout","time":4000.199459393,"data":"{'loss': '0.8632', 'grad_norm': '32.54', 'learning_rate': '6.727e-06', 'epoch': '2.846'}\n"}
+,{"stream_name":"stdout","time":4000.19946319,"data":"{'loss': '0.7591', 'grad_norm': '19.29', 'learning_rate': '4.47e-06', 'epoch': '3.252'}\n"}
+,{"stream_name":"stdout","time":4000.199467072,"data":"{'loss': '0.6756', 'grad_norm': '23.5', 'learning_rate': '2.212e-06', 'epoch': '3.659'}\n"}
+,{"stream_name":"stdout","time":4000.199471558,"data":"{'train_runtime': '592.3', 'train_samples_per_second': '53.15', 'train_steps_per_second': '0.831', 'train_loss': '1.265', 'epoch': '4'}\n"}
+,{"stream_name":"stdout","time":4000.199475745,"data":"seed43: completed 492 updates; loss=1.264607; peak_GiB=6.55\n"}
+,{"stream_name":"stdout","time":4000.199481031,"data":"\n"}
+,{"stream_name":"stdout","time":4000.200541618,"data":"Candidate evidence pilot exit code: 0. Human-review status is pending.\n"}
+,{"stream_name":"stdout","time":4001.296591029,"data":"v25 warmup max differences {'fixed': 0.0, 'dynamic': 0.0}\n"}
+,{"stream_name":"stdout","time":4001.385681535,"data":"v25 base\n"}
+,{"stream_name":"stdout","time":4001.385708116,"data":"       setting  Compositionality correlation  Context variance correlation    RMSE  target_rho  degenerate_targets\n"}
+,{"stream_name":"stdout","time":4001.385714138,"data":" en-nn|ModAvg                       0.49827                       0.21733 0.82825     0.67083                   0\n"}
+,{"stream_name":"stdout","time":4001.385730038,"data":"en-nn|HeadAvg                       0.59346                       0.27579 0.84537     0.75289                   0\n"}
+,{"stream_name":"stdout","time":4001.38573473,"data":" de-nn|ModAvg                       0.41201                       0.29915 0.67036     0.56577                   0\n"}
+,{"stream_name":"stdout","time":4001.385738717,"data":"de-nn|HeadAvg                       0.74012                       0.40407 0.79738     0.80452                   0\n"}
+,{"stream_name":"stdout","time":4001.385742612,"data":"    en-pv|Avg                       0.61136                       0.54750 0.87686     0.71665                   0\n"}
+,{"stream_name":"stdout","time":4001.385746592,"data":"    de-pv|Avg                       0.60414                       0.41758 0.86471     0.74327                   0\n"}
+,{"stream_name":"stdout","time":4001.385750754,"data":"      overall                       0.57656                       0.36023 0.81382     0.70899                   0\n"}
+,{"stream_name":"stdout","time":4001.386734486,"data":"v25 fixed\n"}
+,{"stream_name":"stdout","time":4001.386753993,"data":"       setting  Compositionality correlation  Context variance correlation    RMSE  target_rho  degenerate_targets\n"}
+,{"stream_name":"stdout","time":4001.386759306,"data":" en-nn|ModAvg                       0.51316                       0.23068 0.77375     0.65934                   0\n"}
+,{"stream_name":"stdout","time":4001.3867635,"data":"en-nn|HeadAvg                       0.60824                       0.32632 0.82084     0.76678                   0\n"}
+,{"stream_name":"stdout","time":4001.386767706,"data":" de-nn|ModAvg                       0.45256                       0.28635 0.62526     0.58886                   0\n"}
+,{"stream_name":"stdout","time":4001.386771544,"data":"de-nn|HeadAvg                       0.73045                       0.38573 0.83108     0.79828                   0\n"}
+,{"stream_name":"stdout","time":4001.386807957,"data":"    en-pv|Avg                       0.61335                       0.57241 0.87994     0.68461                   0\n"}
+,{"stream_name":"stdout","time":4001.386814343,"data":"    de-pv|Avg                       0.61244                       0.42781 0.86059     0.73749                   0\n"}
+,{"stream_name":"stdout","time":4001.386818983,"data":"      overall                       0.58837                       0.37155 0.79858     0.70589                   0\n"}
+,{"stream_name":"stdout","time":4001.392580296,"data":"v25 dynamic\n"}
+,{"stream_name":"stdout","time":4001.392599617,"data":"       setting  Compositionality correlation  Context variance correlation    RMSE  target_rho  degenerate_targets\n"}
+,{"stream_name":"stdout","time":4001.392605257,"data":" en-nn|ModAvg                       0.52223                       0.22000 0.78740     0.67084                   0\n"}
+,{"stream_name":"stdout","time":4001.39260939,"data":"en-nn|HeadAvg                       0.60183                       0.28669 0.82357     0.78614                   0\n"}
+,{"stream_name":"stdout","time":4001.392613282,"data":" de-nn|ModAvg                       0.45728                       0.32822 0.64503     0.61938                   0\n"}
+,{"stream_name":"stdout","time":4001.392617161,"data":"de-nn|HeadAvg                       0.72213                       0.45636 0.83895     0.77406                   0\n"}
+,{"stream_name":"stdout","time":4001.392627195,"data":"    en-pv|Avg                       0.62435                       0.53726 0.87045     0.67705                   0\n"}
+,{"stream_name":"stdout","time":4001.392629939,"data":"    de-pv|Avg                       0.62316                       0.37664 0.84929     0.74683                   0\n"}
+,{"stream_name":"stdout","time":4001.392632673,"data":"      overall                       0.59183                       0.36753 0.80245     0.71238                   0\n"}
+,{"stream_name":"stdout","time":4001.396070922,"data":"v25 plain\n"}
+,{"stream_name":"stdout","time":4001.396093271,"data":"       setting  Compositionality correlation  Context variance correlation    RMSE  target_rho  degenerate_targets\n"}
+,{"stream_name":"stdout","time":4001.396098324,"data":" en-nn|ModAvg                       0.57000                       0.23747 0.73542     0.75148                   0\n"}
+,{"stream_name":"stdout","time":4001.396101712,"data":"en-nn|HeadAvg                       0.59619                       0.34011 0.85041     0.76720                   0\n"}
+,{"stream_name":"stdout","time":4001.396105259,"data":" de-nn|ModAvg                       0.44743                       0.16067 0.66340     0.57959                   0\n"}
+,{"stream_name":"stdout","time":4001.396109084,"data":"de-nn|HeadAvg                       0.75997                       0.46607 0.76143     0.81349                   0\n"}
+,{"stream_name":"stdout","time":4001.396112551,"data":"    en-pv|Avg                       0.65049                       0.62314 0.86767     0.69173                   0\n"}
+,{"stream_name":"stdout","time":4001.396116483,"data":"    de-pv|Avg                       0.68258                       0.45095 0.82468     0.79043                   0\n"}
+,{"stream_name":"stdout","time":4001.396120682,"data":"      overall                       0.61778                       0.37974 0.78383     0.73232                   0\n"}
+,{"stream_name":"stdout","time":4001.397026319,"data":"v25 seed43\n"}
+,{"stream_name":"stdout","time":4001.397047572,"data":"       setting  Compositionality correlation  Context variance correlation    RMSE  target_rho  degenerate_targets\n"}
+,{"stream_name":"stdout","time":4001.397052038,"data":" en-nn|ModAvg                       0.58953                       0.17180 0.72610     0.76256                   0\n"}
+,{"stream_name":"stdout","time":4001.397055453,"data":"en-nn|HeadAvg                       0.58844                       0.25331 0.87984     0.74417                   0\n"}
+,{"stream_name":"stdout","time":4001.397059378,"data":" de-nn|ModAvg                       0.46647                       0.20521 0.64009     0.56425                   0\n"}
+,{"stream_name":"stdout","time":4001.397063332,"data":"de-nn|HeadAvg                       0.76638                       0.49822 0.75322     0.82729                   0\n"}
+,{"stream_name":"stdout","time":4001.397067146,"data":"    en-pv|Avg                       0.64201                       0.55729 0.87588     0.72667                   0\n"}
+,{"stream_name":"stdout","time":4001.397070825,"data":"    de-pv|Avg                       0.69852                       0.33882 0.80738     0.79266                   0\n"}
+,{"stream_name":"stdout","time":4001.39707426,"data":"      overall                       0.62522                       0.33744 0.78042     0.73627                   0\n"}
+,{"stream_name":"stdout","time":4001.404022939,"data":"v25 seed_average\n"}
+,{"stream_name":"stdout","time":4001.404051485,"data":"       setting  Compositionality correlation  Context variance correlation    RMSE  target_rho  degenerate_targets\n"}
+,{"stream_name":"stdout","time":4001.404057103,"data":" en-nn|ModAvg                       0.59405                       0.22732 0.71849     0.77052                   0\n"}
+,{"stream_name":"stdout","time":4001.404061093,"data":"en-nn|HeadAvg                       0.60336                       0.28924 0.85816     0.76276                   0\n"}
+,{"stream_name":"stdout","time":4001.404065382,"data":" de-nn|ModAvg                       0.50756                       0.17973 0.64450     0.63247                   0\n"}
+,{"stream_name":"stdout","time":4001.40406986,"data":"de-nn|HeadAvg                       0.76825                       0.49181 0.73634     0.82294                   0\n"}
+,{"stream_name":"stdout","time":4001.4040845,"data":"    en-pv|Avg                       0.66253                       0.61468 0.85492     0.72422                   0\n"}
+,{"stream_name":"stdout","time":4001.404088576,"data":"    de-pv|Avg                       0.70283                       0.41090 0.80129     0.78198                   0\n"}
+,{"stream_name":"stdout","time":4001.40409248,"data":"      overall                       0.63976                       0.36895 0.76895     0.74915                   0\n"}
+,{"stream_name":"stdout","time":4001.404966965,"data":"v25 field_average\n"}
+,{"stream_name":"stdout","time":4001.404983355,"data":"       setting  Compositionality correlation  Context variance correlation    RMSE  target_rho  degenerate_targets\n"}
+,{"stream_name":"stdout","time":4001.404988772,"data":" en-nn|ModAvg                       0.56127                       0.21620 0.76215     0.73829                   0\n"}
+,{"stream_name":"stdout","time":4001.40499266,"data":"en-nn|HeadAvg                       0.60856                       0.32255 0.83297     0.76795                   0\n"}
+,{"stream_name":"stdout","time":4001.405001148,"data":" de-nn|ModAvg                       0.49463                       0.26196 0.65840     0.66976                   0\n"}
+,{"stream_name":"stdout","time":4001.405004031,"data":"de-nn|HeadAvg                       0.76412                       0.37227 0.74079     0.82220                   0\n"}
+,{"stream_name":"stdout","time":4001.405006609,"data":"    en-pv|Avg                       0.65014                       0.61646 0.84546     0.71154                   0\n"}
+,{"stream_name":"stdout","time":4001.405009076,"data":"    de-pv|Avg                       0.66312                       0.47319 0.81223     0.79622                   0\n"}
+,{"stream_name":"stdout","time":4001.405011547,"data":"      overall                       0.62364                       0.37711 0.77534     0.75099                   0\n"}
+,{"stream_name":"stdout","time":4001.409161855,"data":"v25 type_shift\n"}
+,{"stream_name":"stdout","time":4001.409181814,"data":"       setting  Compositionality correlation  Context variance correlation    RMSE  target_rho  degenerate_targets\n"}
+,{"stream_name":"stdout","time":4001.409188561,"data":" en-nn|ModAvg                       0.49827                       0.21733 0.82825     0.67083                   0\n"}
+,{"stream_name":"stdout","time":4001.409193627,"data":"en-nn|HeadAvg                       0.59346                       0.27579 0.84537     0.75289                   0\n"}
+,{"stream_name":"stdout","time":4001.409198097,"data":" de-nn|ModAvg                       0.48751                       0.29915 0.63859     0.61918                   0\n"}
+,{"stream_name":"stdout","time":4001.409217105,"data":"de-nn|HeadAvg                       0.74012                       0.40407 0.79738     0.80452                   0\n"}
+,{"stream_name":"stdout","time":4001.409222189,"data":"    en-pv|Avg                       0.61136                       0.54750 0.87686     0.71665                   0\n"}
+,{"stream_name":"stdout","time":4001.40922717,"data":"    de-pv|Avg                       0.60414                       0.41758 0.86471     0.74327                   0\n"}
+,{"stream_name":"stdout","time":4001.409231245,"data":"      overall                       0.58915                       0.36023 0.80853     0.71789                   0\n"}
+,{"stream_name":"stdout","time":4024.898444488,"data":"     setting candidate     reference                       metric    delta  lower_95  upper_95\n"}
+,{"stream_name":"stdout","time":4024.89849574,"data":"de-nn|ModAvg   dynamic         fixed Compositionality correlation  0.00471  -0.04272   0.06178\n"}
+,{"stream_name":"stdout","time":4024.898516326,"data":"de-nn|ModAvg   dynamic         fixed Context variance correlation  0.04187  -0.07047   0.16845\n"}
+,{"stream_name":"stdout","time":4024.898521253,"data":"de-nn|ModAvg   dynamic         fixed                         RMSE  0.01977   0.00406   0.03440\n"}
+,{"stream_name":"stdout","time":4024.898524836,"data":"de-nn|ModAvg   dynamic         fixed         Target mean Spearman  0.03052  -0.03867   0.11059\n"}
+,{"stream_name":"stdout","time":4024.898528186,"data":"de-nn|ModAvg   dynamic          base Compositionality correlation  0.04527  -0.01978   0.11579\n"}
+,{"stream_name":"stdout","time":4024.898531485,"data":"de-nn|ModAvg   dynamic          base Context variance correlation  0.02907  -0.11658   0.18362\n"}
+,{"stream_name":"stdout","time":4024.898535064,"data":"de-nn|ModAvg   dynamic          base                         RMSE -0.02534  -0.04453  -0.00751\n"}
+,{"stream_name":"stdout","time":4024.898538654,"data":"de-nn|ModAvg   dynamic          base         Target mean Spearman  0.05360  -0.04799   0.15582\n"}
+,{"stream_name":"stdout","time":4024.898542701,"data":"de-nn|ModAvg   dynamic  seed_average Compositionality correlation -0.05028  -0.16680   0.05195\n"}
+,{"stream_name":"stdout","time":4024.898546739,"data":"de-nn|ModAvg   dynamic  seed_average Context variance correlation  0.14849  -0.05489   0.34855\n"}
+,{"stream_name":"stdout","time":4024.898550133,"data":"de-nn|ModAvg   dynamic  seed_average                         RMSE  0.00053  -0.03092   0.03306\n"}
+,{"stream_name":"stdout","time":4024.898553946,"data":"de-nn|ModAvg   dynamic  seed_average         Target mean Spearman -0.01309  -0.13842   0.10925\n"}
+,{"stream_name":"stdout","time":4024.898557697,"data":"de-nn|ModAvg   dynamic field_average Compositionality correlation -0.03735  -0.14254   0.06001\n"}
+,{"stream_name":"stdout","time":4024.898561287,"data":"de-nn|ModAvg   dynamic field_average Context variance correlation  0.06626  -0.08919   0.23301\n"}
+,{"stream_name":"stdout","time":4024.898564846,"data":"de-nn|ModAvg   dynamic field_average                         RMSE -0.01338  -0.03381   0.00941\n"}
+,{"stream_name":"stdout","time":4024.898568052,"data":"de-nn|ModAvg   dynamic field_average         Target mean Spearman -0.05038  -0.17065   0.06767\n"}
+,{"stream_name":"stdout","time":4024.8985715,"data":"     overall   dynamic         fixed Compositionality correlation  0.00346  -0.00866   0.01599\n"}
+,{"stream_name":"stdout","time":4024.898575284,"data":"     overall   dynamic         fixed Context variance correlation -0.00402  -0.04702   0.03905\n"}
+,{"stream_name":"stdout","time":4024.8985789,"data":"     overall   dynamic         fixed                         RMSE  0.00387  -0.00726   0.01515\n"}
+,{"stream_name":"stdout","time":4024.898582289,"data":"     overall   dynamic         fixed         Target mean Spearman  0.00649  -0.01639   0.03043\n"}
+,{"stream_name":"stdout","time":4024.898587742,"data":"     overall   dynamic          base Compositionality correlation  0.01527  -0.00370   0.03464\n"}
+,{"stream_name":"stdout","time":4024.898592039,"data":"     overall   dynamic          base Context variance correlation  0.00730  -0.05117   0.06209\n"}
+,{"stream_name":"stdout","time":4024.898595735,"data":"     overall   dynamic          base                         RMSE -0.01137  -0.02823   0.00564\n"}
+,{"stream_name":"stdout","time":4024.898599607,"data":"     overall   dynamic          base         Target mean Spearman  0.00339  -0.03008   0.03616\n"}
+,{"stream_name":"stdout","time":4024.8986034,"data":"     overall   dynamic  seed_average Compositionality correlation -0.04793  -0.07826  -0.01823\n"}
+,{"stream_name":"stdout","time":4024.898607197,"data":"     overall   dynamic  seed_average Context variance correlation -0.00142  -0.06119   0.05804\n"}
+,{"stream_name":"stdout","time":4024.898616315,"data":"     overall   dynamic  seed_average                         RMSE  0.03350   0.00830   0.05961\n"}
+,{"stream_name":"stdout","time":4024.898620658,"data":"     overall   dynamic  seed_average         Target mean Spearman -0.03676  -0.07876   0.00675\n"}
+,{"stream_name":"stdout","time":4024.898624641,"data":"     overall   dynamic field_average Compositionality correlation -0.03181  -0.05615  -0.00748\n"}
+,{"stream_name":"stdout","time":4024.898628416,"data":"     overall   dynamic field_average Context variance correlation -0.00958  -0.06752   0.04656\n"}
+,{"stream_name":"stdout","time":4024.898632364,"data":"     overall   dynamic field_average                         RMSE  0.02711   0.00864   0.04620\n"}
+,{"stream_name":"stdout","time":4024.898636199,"data":"     overall   dynamic field_average         Target mean Spearman -0.03861  -0.07424  -0.00326\n"}
+,{"stream_name":"stdout","time":4024.903907947,"data":"{'smoke': False, 'warmup_max_difference': {'fixed': 0.0, 'dynamic': 0.0}, 'dynamic_plan_jaccard': {'2': 1.0, '3': 0.008, '4': 0.0}, 'redline': True}\n"}
+,{"stream_name":"stdout","time":4024.918200532,"data":"v24 warmup max differences {'fixed': 0.0, 'dynamic': 0.0}\n"}
+,{"stream_name":"stdout","time":4025.008823287,"data":"v24 base\n"}
+,{"stream_name":"stdout","time":4025.008855325,"data":"       setting  Compositionality correlation  Context variance correlation    RMSE  target_rho  degenerate_targets\n"}
+,{"stream_name":"stdout","time":4025.008870002,"data":" en-nn|ModAvg                       0.64285                           NaN 0.82948     0.74461                   0\n"}
+,{"stream_name":"stdout","time":4025.00887428,"data":"en-nn|HeadAvg                       0.55165                           NaN 0.75188     0.66210                   0\n"}
+,{"stream_name":"stdout","time":4025.00887826,"data":" de-nn|ModAvg                       0.40629                       0.53420 0.80670     0.55312                   0\n"}
+,{"stream_name":"stdout","time":4025.008882468,"data":"de-nn|HeadAvg                       0.80365                       0.51268 0.70300     0.89182                   0\n"}
+,{"stream_name":"stdout","time":4025.008886471,"data":"    en-pv|Avg                       0.56483                       0.26229 0.92560     0.75439                   0\n"}
+,{"stream_name":"stdout","time":4025.008890521,"data":"    de-pv|Avg                       0.53130                       0.25028 0.90771     0.70901                   0\n"}
+,{"stream_name":"stdout","time":4025.008894522,"data":"      overall                       0.58343                       0.38986 0.82073     0.71918                   0\n"}
+,{"stream_name":"stdout","time":4025.009824818,"data":"v24 fixed\n"}
+,{"stream_name":"stdout","time":4025.009845518,"data":"       setting  Compositionality correlation  Context variance correlation    RMSE  target_rho  degenerate_targets\n"}
+,{"stream_name":"stdout","time":4025.009850626,"data":" en-nn|ModAvg                       0.63172                           NaN 0.84625     0.74769                   0\n"}
+,{"stream_name":"stdout","time":4025.009855315,"data":"en-nn|HeadAvg                       0.59717                           NaN 0.74929     0.72923                   0\n"}
+,{"stream_name":"stdout","time":4025.009868235,"data":" de-nn|ModAvg                       0.46926                       0.53126 0.79986     0.62717                   0\n"}
+,{"stream_name":"stdout","time":4025.00987285,"data":"de-nn|HeadAvg                       0.78868                       0.50401 0.76224     0.87325                   0\n"}
+,{"stream_name":"stdout","time":4025.00987717,"data":"    en-pv|Avg                       0.55313                       0.40022 0.93454     0.70723                   0\n"}
+,{"stream_name":"stdout","time":4025.009895774,"data":"    de-pv|Avg                       0.54724                       0.29255 0.89645     0.72236                   0\n"}
+,{"stream_name":"stdout","time":4025.009900208,"data":"      overall                       0.59787                       0.43201 0.83144     0.73449                   0\n"}
+,{"stream_name":"stdout","time":4025.014254488,"data":"v24 dynamic\n"}
+,{"stream_name":"stdout","time":4025.01427972,"data":"       setting  Compositionality correlation  Context variance correlation    RMSE  target_rho  degenerate_targets\n"}
+,{"stream_name":"stdout","time":4025.014285832,"data":" en-nn|ModAvg                       0.64308                           NaN 0.83887     0.76331                   0\n"}
+,{"stream_name":"stdout","time":4025.014290502,"data":"en-nn|HeadAvg                       0.57370                           NaN 0.75186     0.69131                   0\n"}
+,{"stream_name":"stdout","time":4025.014294765,"data":" de-nn|ModAvg                       0.48159                       0.62575 0.79027     0.63801                   0\n"}
+,{"stream_name":"stdout","time":4025.014298627,"data":"de-nn|HeadAvg                       0.79908                       0.48060 0.72492     0.88000                   0\n"}
+,{"stream_name":"stdout","time":4025.014304291,"data":"    en-pv|Avg                       0.55297                       0.39577 0.94314     0.72280                   0\n"}
+,{"stream_name":"stdout","time":4025.014308682,"data":"    de-pv|Avg                       0.53956                       0.28676 0.90173     0.73615                   0\n"}
+,{"stream_name":"stdout","time":4025.014314603,"data":"      overall                       0.59833                       0.44722 0.82513     0.73860                   0\n"}
+,{"stream_name":"stdout","time":4025.020523585,"data":"v24 plain\n"}
+,{"stream_name":"stdout","time":4025.020557998,"data":"       setting  Compositionality correlation  Context variance correlation    RMSE  target_rho  degenerate_targets\n"}
+,{"stream_name":"stdout","time":4025.020563251,"data":" en-nn|ModAvg                       0.60869                           NaN 0.86541     0.70945                   0\n"}
+,{"stream_name":"stdout","time":4025.020567479,"data":"en-nn|HeadAvg                       0.54849                           NaN 0.73004     0.68709                   0\n"}
+,{"stream_name":"stdout","time":4025.020571949,"data":" de-nn|ModAvg                       0.43040                       0.41280 0.77020     0.54775                   0\n"}
+,{"stream_name":"stdout","time":4025.020576576,"data":"de-nn|HeadAvg                       0.78479                       0.52699 0.75972     0.87991                   0\n"}
+,{"stream_name":"stdout","time":4025.020581067,"data":"    en-pv|Avg                       0.60945                       0.52392 0.93950     0.73971                   0\n"}
+,{"stream_name":"stdout","time":4025.020585187,"data":"    de-pv|Avg                       0.61177                       0.69522 0.87638     0.75306                   0\n"}
+,{"stream_name":"stdout","time":4025.020589228,"data":"      overall                       0.59893                       0.53973 0.82354     0.71950                   0\n"}
+,{"stream_name":"stdout","time":4025.024456276,"data":"v24 seed43\n"}
+,{"stream_name":"stdout","time":4025.024475545,"data":"       setting  Compositionality correlation  Context variance correlation    RMSE  target_rho  degenerate_targets\n"}
+,{"stream_name":"stdout","time":4025.024481711,"data":" en-nn|ModAvg                       0.60194                           NaN 0.84653     0.69321                   0\n"}
+,{"stream_name":"stdout","time":4025.024486606,"data":"en-nn|HeadAvg                       0.61055                           NaN 0.68965     0.76941                   0\n"}
+,{"stream_name":"stdout","time":4025.024516247,"data":" de-nn|ModAvg                       0.39499                       0.42565 0.78581     0.53253                   0\n"}
+,{"stream_name":"stdout","time":4025.024521077,"data":"de-nn|HeadAvg                       0.78916                       0.47715 0.73543     0.87629                   0\n"}
+,{"stream_name":"stdout","time":4025.02452567,"data":"    en-pv|Avg                       0.62610                       0.51368 0.94250     0.74238                   0\n"}
+,{"stream_name":"stdout","time":4025.024529334,"data":"    de-pv|Avg                       0.59886                       0.41935 0.88853     0.70545                   0\n"}
+,{"stream_name":"stdout","time":4025.024533036,"data":"      overall                       0.60360                       0.45896 0.81474     0.71988                   0\n"}
+,{"stream_name":"stdout","time":4025.028240832,"data":"v24 seed_average\n"}
+,{"stream_name":"stdout","time":4025.028257939,"data":"       setting  Compositionality correlation  Context variance correlation    RMSE  target_rho  degenerate_targets\n"}
+,{"stream_name":"stdout","time":4025.028263264,"data":" en-nn|ModAvg                       0.62362                           NaN 0.84489     0.71615                   0\n"}
+,{"stream_name":"stdout","time":4025.028267876,"data":"en-nn|HeadAvg                       0.59209                           NaN 0.69995     0.73932                   0\n"}
+,{"stream_name":"stdout","time":4025.028272232,"data":" de-nn|ModAvg                       0.43491                       0.41720 0.77169     0.57298                   0\n"}
+,{"stream_name":"stdout","time":4025.028276332,"data":"de-nn|HeadAvg                       0.79645                       0.51853 0.72516     0.88403                   0\n"}
+,{"stream_name":"stdout","time":4025.02828017,"data":"    en-pv|Avg                       0.62606                       0.55150 0.92991     0.72903                   0\n"}
+,{"stream_name":"stdout","time":4025.028284304,"data":"    de-pv|Avg                       0.61833                       0.56974 0.86436     0.74461                   0\n"}
+,{"stream_name":"stdout","time":4025.028288495,"data":"      overall                       0.61524                       0.51424 0.80599     0.73102                   0\n"}
+,{"stream_name":"stdout","time":4025.029306812,"data":"v24 field_average\n"}
+,{"stream_name":"stdout","time":4025.029324115,"data":"       setting  Compositionality correlation  Context variance correlation    RMSE  target_rho  degenerate_targets\n"}
+,{"stream_name":"stdout","time":4025.029329758,"data":" en-nn|ModAvg                       0.64037                           NaN 0.82622     0.73893                   0\n"}
+,{"stream_name":"stdout","time":4025.029334839,"data":"en-nn|HeadAvg                       0.57179                           NaN 0.71853     0.70394                   0\n"}
+,{"stream_name":"stdout","time":4025.029356812,"data":" de-nn|ModAvg                       0.47677                       0.51692 0.77830     0.61849                   0\n"}
+,{"stream_name":"stdout","time":4025.029361811,"data":"de-nn|HeadAvg                       0.80712                       0.54622 0.69377     0.89480                   0\n"}
+,{"stream_name":"stdout","time":4025.029366546,"data":"    en-pv|Avg                       0.62155                       0.42247 0.89451     0.76107                   0\n"}
+,{"stream_name":"stdout","time":4025.029371491,"data":"    de-pv|Avg                       0.62511                       0.45406 0.84546     0.77130                   0\n"}
+,{"stream_name":"stdout","time":4025.029375946,"data":"      overall                       0.62379                       0.48492 0.79280     0.74809                   0\n"}
+,{"stream_name":"stdout","time":4025.033520693,"data":"v24 type_shift\n"}
+,{"stream_name":"stdout","time":4025.033540634,"data":"       setting  Compositionality correlation  Context variance correlation    RMSE  target_rho  degenerate_targets\n"}
+,{"stream_name":"stdout","time":4025.033547489,"data":" en-nn|ModAvg                       0.64285                           NaN 0.82948     0.74461                   0\n"}
+,{"stream_name":"stdout","time":4025.033553923,"data":"en-nn|HeadAvg                       0.55165                           NaN 0.75188     0.66210                   0\n"}
+,{"stream_name":"stdout","time":4025.03355906,"data":" de-nn|ModAvg                       0.46973                       0.53420 0.78903     0.64746                   0\n"}
+,{"stream_name":"stdout","time":4025.033564292,"data":"de-nn|HeadAvg                       0.80365                       0.51268 0.70300     0.89182                   0\n"}
+,{"stream_name":"stdout","time":4025.033569174,"data":"    en-pv|Avg                       0.56483                       0.26229 0.92560     0.75439                   0\n"}
+,{"stream_name":"stdout","time":4025.033573593,"data":"    de-pv|Avg                       0.53130                       0.25028 0.90771     0.70901                   0\n"}
+,{"stream_name":"stdout","time":4025.033578034,"data":"      overall                       0.59400                       0.38986 0.81778     0.73490                   0\n"}
+,{"stream_name":"stderr","time":4025.154861315,"data":"/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:227: RuntimeWarning: Degrees of freedom \u003c= 0 for slice\n"}
+,{"stream_name":"stderr","time":4025.154902835,"data":"  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,\n"}
+,{"stream_name":"stderr","time":4025.15490868,"data":"/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:216: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":4025.154913317,"data":"  ret = um.true_divide(\n"}
+,{"stream_name":"stderr","time":4025.154917601,"data":"/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:219: RuntimeWarning: invalid value encountered in scalar divide\n"}
+,{"stream_name":"stderr","time":4025.154922195,"data":"  ret = ret.dtype.type(ret / rcount)\n"}
+,{"stream_name":"stderr","time":4025.15492578,"data":"\n"}
+,{"stream_name":"stderr","time":4025.15492916,"data":"/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:227: RuntimeWarning: Degrees of freedom \u003c= 0 for slice\n"}
+,{"stream_name":"stderr","time":4025.154933604,"data":"  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,\n"}
+,{"stream_name":"stderr","time":4025.154938205,"data":"/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:216: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":4025.154942265,"data":"  ret = um.true_divide(\n"}
+,{"stream_name":"stderr","time":4025.154946108,"data":"/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:219: RuntimeWarning: invalid value encountered in scalar divide\n"}
+,{"stream_name":"stderr","time":4025.154950405,"data":"  ret = ret.dtype.type(ret / rcount)\n"}
+,{"stream_name":"stdout","time":4049.339100298,"data":"     setting candidate     reference                       metric    delta  lower_95  upper_95\n"}
+,{"stream_name":"stdout","time":4049.339161223,"data":"de-nn|ModAvg   dynamic         fixed Compositionality correlation  0.01233  -0.03359   0.05558\n"}
+,{"stream_name":"stdout","time":4049.339165358,"data":"de-nn|ModAvg   dynamic         fixed Context variance correlation  0.09449  -0.01835   0.21120\n"}
+,{"stream_name":"stdout","time":4049.339168275,"data":"de-nn|ModAvg   dynamic         fixed                         RMSE -0.00959  -0.03120   0.01174\n"}
+,{"stream_name":"stdout","time":4049.339179558,"data":"de-nn|ModAvg   dynamic         fixed         Target mean Spearman  0.01084  -0.05126   0.07565\n"}
+,{"stream_name":"stdout","time":4049.339182428,"data":"de-nn|ModAvg   dynamic          base Compositionality correlation  0.07530  -0.00057   0.16993\n"}
+,{"stream_name":"stdout","time":4049.339203408,"data":"de-nn|ModAvg   dynamic          base Context variance correlation  0.09156  -0.05030   0.24175\n"}
+,{"stream_name":"stdout","time":4049.339208254,"data":"de-nn|ModAvg   dynamic          base                         RMSE -0.01643  -0.04331   0.00697\n"}
+,{"stream_name":"stdout","time":4049.339212519,"data":"de-nn|ModAvg   dynamic          base         Target mean Spearman  0.08489  -0.01724   0.20049\n"}
+,{"stream_name":"stdout","time":4049.339216645,"data":"de-nn|ModAvg   dynamic  seed_average Compositionality correlation  0.04668  -0.08393   0.17324\n"}
+,{"stream_name":"stdout","time":4049.339221126,"data":"de-nn|ModAvg   dynamic  seed_average Context variance correlation  0.20855   0.05391   0.36243\n"}
+,{"stream_name":"stdout","time":4049.339225393,"data":"de-nn|ModAvg   dynamic  seed_average                         RMSE  0.01858  -0.03051   0.06047\n"}
+,{"stream_name":"stdout","time":4049.33922944,"data":"de-nn|ModAvg   dynamic  seed_average         Target mean Spearman  0.06503  -0.07921   0.20438\n"}
+,{"stream_name":"stdout","time":4049.339233419,"data":"de-nn|ModAvg   dynamic field_average Compositionality correlation  0.00482  -0.10499   0.12420\n"}
+,{"stream_name":"stdout","time":4049.339237408,"data":"de-nn|ModAvg   dynamic field_average Context variance correlation  0.10883  -0.04552   0.26959\n"}
+,{"stream_name":"stdout","time":4049.339241283,"data":"de-nn|ModAvg   dynamic field_average                         RMSE  0.01197  -0.02020   0.03613\n"}
+,{"stream_name":"stdout","time":4049.339245214,"data":"de-nn|ModAvg   dynamic field_average         Target mean Spearman  0.01952  -0.10181   0.15014\n"}
+,{"stream_name":"stdout","time":4049.339251011,"data":"     overall   dynamic         fixed Compositionality correlation  0.00046  -0.01182   0.01131\n"}
+,{"stream_name":"stdout","time":4049.339258299,"data":"     overall   dynamic         fixed Context variance correlation  0.01521  -0.04375   0.07483\n"}
+,{"stream_name":"stdout","time":4049.339261171,"data":"     overall   dynamic         fixed                         RMSE -0.00630  -0.01781   0.00436\n"}
+,{"stream_name":"stdout","time":4049.339263777,"data":"     overall   dynamic         fixed         Target mean Spearman  0.00411  -0.01438   0.02321\n"}
+,{"stream_name":"stdout","time":4049.339267644,"data":"     overall   dynamic          base Compositionality correlation  0.01490  -0.00264   0.03470\n"}
+,{"stream_name":"stdout","time":4049.339270414,"data":"     overall   dynamic          base Context variance correlation  0.05736  -0.01356   0.12011\n"}
+,{"stream_name":"stdout","time":4049.339273026,"data":"     overall   dynamic          base                         RMSE  0.00441  -0.00982   0.01832\n"}
+,{"stream_name":"stdout","time":4049.339289474,"data":"     overall   dynamic          base         Target mean Spearman  0.01942  -0.01104   0.04967\n"}
+,{"stream_name":"stdout","time":4049.339294354,"data":"     overall   dynamic  seed_average Compositionality correlation -0.01691  -0.05080   0.01990\n"}
+,{"stream_name":"stdout","time":4049.339299038,"data":"     overall   dynamic  seed_average Context variance correlation -0.06702  -0.17093   0.03446\n"}
+,{"stream_name":"stdout","time":4049.339303168,"data":"     overall   dynamic  seed_average                         RMSE  0.01914  -0.01728   0.05521\n"}
+,{"stream_name":"stdout","time":4049.339307747,"data":"     overall   dynamic  seed_average         Target mean Spearman  0.00758  -0.04001   0.05441\n"}
+,{"stream_name":"stdout","time":4049.339316794,"data":"     overall   dynamic field_average Compositionality correlation -0.02546  -0.05039   0.00106\n"}
+,{"stream_name":"stdout","time":4049.33932082,"data":"     overall   dynamic field_average Context variance correlation -0.03770  -0.12445   0.04463\n"}
+,{"stream_name":"stdout","time":4049.339324715,"data":"     overall   dynamic field_average                         RMSE  0.03234   0.01252   0.05135\n"}
+,{"stream_name":"stdout","time":4049.339328601,"data":"     overall   dynamic field_average         Target mean Spearman -0.00949  -0.04563   0.02731\n"}
+,{"stream_name":"stdout","time":4049.34036951,"data":"{'smoke': False, 'warmup_max_difference': {'fixed': 0.0, 'dynamic': 0.0}, 'dynamic_plan_jaccard': {'2': 1.0, '3': 0.0, '4': 0.0}, 'redline': False}\n"}
+,{"stream_name":"stderr","time":4052.344931082,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":4052.3449712,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":4052.524346136,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":4052.52438619,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":4053.37241546,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":4053.478218216,"data":"[NbConvertApp] Writing 223530 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":4056.242591641,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":4056.944066687,"data":"[NbConvertApp] Writing 782483 bytes to __results__.html\n"}
+]

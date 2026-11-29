@@ -1,0 +1,689 @@
+[{"stream_name":"stderr","time":8.331151404,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.331209272,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.331215462,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.331219161,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.944739282,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.944760261999999,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.944763938,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.944781422,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":10.205133642,"data":"[环境] CUDA_VISIBLE_DEVICES=0 （本进程只看见这 1 张卡 → Trainer 不会套 nn.DataParallel → 梯度显存不翻倍）\n"}
+,{"stream_name":"stdout","time":45.01050149,"data":"torch 2.11.0+cu130\n"}
+,{"stream_name":"stdout","time":45.034520795,"data":"绘图字体: Liberation Sans | 图注语言: en (English only)\n"}
+,{"stream_name":"stdout","time":45.52210673,"data":"{'device': 'cuda', 'bf16': False, 'fp16': True, 'tf32': True, 'workers': 2, 'torch': '2.11.0+cu130', 'platform': 'Linux', 'python': '3.13.16'}\n"}
+,{"stream_name":"stdout","time":45.522140455,"data":"GPU0: Tesla T4 | 14.6 GiB | compute capability 7.5 | 原生bf16=False | fp16=True\n"}
+,{"stream_name":"stdout","time":45.52214713,"data":"物理卡：1 张可见（合计 14.6 GiB）；本 notebook 绑定物理 GPU0，在进程内编号为 cuda:0\n"}
+,{"stream_name":"stdout","time":45.522152417,"data":"→ 单卡模式：Trainer 看到 n_gpu=1 → **不会**自动套 nn.DataParallel（DataParallel 的反向传播会额外复制一整份梯度，Qwen-1.5B 要多花 5.75 GiB）\n"}
+,{"stream_name":"stdout","time":45.938032949,"data":"DATA_MODE=orig（只用原始数据）\n"}
+,{"stream_name":"stdout","time":45.996571107,"data":"数据身份校验通过：4 个官方 TSV 的 md5 指纹逐位匹配\n"}
+,{"stream_name":"stdout","time":46.081501434,"data":"en-nn 原始形状: (3480, 9)\n"}
+,{"stream_name":"stdout","time":46.08152626,"data":"列名: ['ContextID', 'Compound', 'Mod', 'Head', 'ModAvg', 'ModStd', 'HeadAvg', 'HeadStd', 'Context']\n"}
+,{"stream_name":"stdout","time":46.081531544,"data":"       Compound  ModAvg  HeadAvg                                                                                                                                                                    Context\n"}
+,{"stream_name":"stdout","time":46.081542093,"data":"0  account book     3.5      3.8  Correspondence, letterbooks, account books, and writings together with family papers concerning Charles, Clement, Edward, James, Nicholas, Thomas, and William S. Biddle.\n"}
+,{"stream_name":"stdout","time":46.081546233,"data":"1  account book     3.0      3.9                                                                                               Let me see, (looking at my account book ) that is two weeks wages making $8.\n"}
+,{"stream_name":"stdout","time":46.081564667,"data":"2  account book     4.4      4.1                              She drops her black silk b\n"}
+,{"stream_name":"stdout","time":46.08157013,"data":"\n"}
+,{"stream_name":"stdout","time":46.081574539,"data":"--- 标签分布 ---\n"}
+,{"stream_name":"stdout","time":46.081579584,"data":"ModAvg: 均值 3.659 | 标准差 0.997 | 最小 0.00 | 最大 5.00\n"}
+,{"stream_name":"stdout","time":46.081596145,"data":"HeadAvg: 均值 3.913 | 标准差 0.887 | 最小 0.00 | 最大 5.00\n"}
+,{"stream_name":"stdout","time":46.08159994,"data":"\n"}
+,{"stream_name":"stdout","time":46.081603081,"data":"--- 句子长度（词）分位 ---\n"}
+,{"stream_name":"stdout","time":46.081606543,"data":"{'p50': 25.0, 'p90': 39.0, 'p95': 42.0, 'p99': 45.0, 'max': 48.0}\n"}
+,{"stream_name":"stdout","time":46.08160993,"data":"→ 句子很短，MAX_LENGTH=160 足够，不会因为截断丢掉关键信息。\n"}
+,{"stream_name":"stdout","time":46.182269055,"data":"[en-nn] 形状 (3480, 12) | 目标数 444 | 每目标例句数中位 8.0 | ContextID 是否还在: False\n"}
+,{"stream_name":"stdout","time":46.182298118,"data":"[de-nn] 形状 (3298, 12) | 目标数 461 | 每目标例句数中位 6.0 | ContextID 是否还在: False\n"}
+,{"stream_name":"stdout","time":46.182303555,"data":"[en-pv] 形状 (1557, 10) | 目标数 158 | 每目标例句数中位 10.0 | ContextID 是否还在: False\n"}
+,{"stream_name":"stdout","time":46.182307783,"data":"[de-pv] 形状 (1490, 10) | 目标数 158 | 每目标例句数中位 10.0 | ContextID 是否还在: False\n"}
+,{"stream_name":"stdout","time":46.216299947,"data":"归一化与词干工具就绪\n"}
+,{"stream_name":"stdout","time":46.255629763,"data":"MWE   : potato cake\n"}
+,{"stream_name":"stdout","time":46.255659084,"data":"原句  : Cakes of white flour and of whole meal are to be seen, as in other places; but potato cakes belong more especially to Ireland.\n"}
+,{"stream_name":"stdout","time":46.255678041,"data":"\n"}
+,{"stream_name":"stdout","time":46.255682772,"data":"句子切成 24 个词: ['cakes', 'of', 'white', 'flour', 'and', 'of', 'whole', 'meal', 'are', 'to', 'be', 'seen', 'as', 'in']\n"}
+,{"stream_name":"stdout","time":46.255687323,"data":"\n"}
+,{"stream_name":"stdout","time":46.255691752,"data":"归一化与词干:\n"}
+,{"stream_name":"stdout","time":46.255695957,"data":"  fold(MWE) = potatocake\n"}
+,{"stream_name":"stdout","time":46.255700272,"data":"  词干键(复合词) = ['pot', 'pota', 'potat']\n"}
+,{"stream_name":"stdout","time":46.255705413,"data":"\n"}
+,{"stream_name":"stdout","time":46.255708739,"data":"最小版本（只做 S0 精确匹配）: 命中 → 'potato cake'\n"}
+,{"stream_name":"stdout","time":46.255712591,"data":"→ 精确匹配在复合词上够用，但在小品词动词上只能覆盖约三分之一；\n"}
+,{"stream_name":"stdout","time":46.255716843,"data":"   所以下一格把级联封装成一个函数，逐级放宽。\n"}
+,{"stream_name":"stdout","time":46.284317969,"data":"策略  : S0 精确匹配\n"}
+,{"stream_name":"stdout","time":46.284351469,"data":"标记后: Cakes of white flour and of whole meal are to be seen, as in other places; but [[potato cake]]s belong more especially to Ireland.\n"}
+,{"stream_name":"stdout","time":46.284357063,"data":"最终输入: MWE: potato cake | Context: Cakes of white flour and of whole meal are to be seen, as in other places; but [[potato cake]]s belong more especially to Ireland.\n"}
+,{"stream_name":"stdout","time":46.417430425,"data":"en-nn 定位覆盖（n=3480）成功标出 span 100.0% | S0 精确匹配 3432 | S3 英文词干前缀 48\n"}
+,{"stream_name":"stdout","time":46.485342519,"data":"de-nn 定位覆盖（n=3298）成功标出 span 96.0% | S0 精确匹配 3162 | S1 历史转写还原 132 | S2a 德语前缀型(屈折) 4\n"}
+,{"stream_name":"stdout","time":46.70716784,"data":"en-pv 定位覆盖（n=1557）成功标出 span 86.3% | S3 英文词干前缀 819 | S0 精确匹配 523 | S5 未定位 214 | S4 相邻窗口 1\n"}
+,{"stream_name":"stdout","time":46.783775777,"data":"de-pv 定位覆盖（n=1490）成功标出 span 77.7% | S2a 德语前缀型(屈折) 735 | S5 未定位 332 | S0 精确匹配 310 | S2b 德语后置型(动词分离) 112 | S1 历史转写还原 1\n"}
+,{"stream_name":"stdout","time":47.199188965,"data":"官方源连通性探测: 通  (https://huggingface.co/api/models/FacebookAI/xlm-roberta-large)\n"}
+,{"stream_name":"stdout","time":47.199215763,"data":"→ 使用官方 huggingface.co（云端 GPU 直连即走这条）\n"}
+,{"stream_name":"stderr","time":47.446719893,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":47.446744734,"data":"\n"}
+,{"stream_name":"stderr","time":47.446749149,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":84.49195196,"data":"权重就绪: FacebookAI/xlm-roberta-large @ https://huggingface.co\n"}
+,{"stream_name":"stdout","time":84.491981592,"data":"         -\u003e /root/.cache/huggingface/hub/models--FacebookAI--xlm-roberta-large/snapshots/c23d21b0620b635a76227c604d44e43a9f0ee389\n"}
+,{"stream_name":"stdout","time":86.796377877,"data":"tokenizer: XLMRobertaTokenizer | pad: \u003cpad\u003e | padding_side: right\n"}
+,{"stream_name":"stdout","time":91.482960822,"data":"en-nn 训练集 (2801, 15) | 验证集 (679, 15)\n"}
+,{"stream_name":"stdout","time":91.482999909,"data":"目标交集: 0 （必须为 0）\n"}
+,{"stream_name":"stdout","time":91.483007124,"data":"  en-nn·ModAvg: train 均值 3.669 | val 均值 3.615\n"}
+,{"stream_name":"stdout","time":91.48301241,"data":"  en-nn·HeadAvg: train 均值 3.903 | val 均值 3.955\n"}
+,{"stream_name":"stdout","time":91.483017266,"data":"示例解码: \u003cs\u003e MWE: potato cake | Context: Cakes of white flour and of whole meal are to be seen, as in other places; but [[potato cake]]s belong more especially to Ireland.\u003c/s\u003e\n"}
+,{"stream_name":"stdout","time":91.603941647,"data":"序列长度: 中位 48 | 均值 49 | 最长 96\n"}
+,{"stream_name":"stdout","time":91.603971868,"data":"定长补齐到 160 的 token 总量: 448,160\n"}
+,{"stream_name":"stdout","time":91.603978917,"data":"动态补齐的 token 总量            : 193,124\n"}
+,{"stream_name":"stdout","time":91.603984467,"data":"→ 动态补齐省下 56.9% 的 token，注意力开销按平方计，实际省得更多。\n"}
+,{"stream_name":"stdout","time":91.632075162,"data":"input_ids        shape=(4, 64) dtype=torch.int64\n"}
+,{"stream_name":"stdout","time":91.632098162,"data":"attention_mask   shape=(4, 64) dtype=torch.int64\n"}
+,{"stream_name":"stdout","time":91.632104822,"data":"labels           shape=(4, 2) dtype=torch.float32\n"}
+,{"stream_name":"stdout","time":91.632110358,"data":"labels_raw       shape=(4, 2) dtype=torch.float32\n"}
+,{"stream_name":"stdout","time":91.632115818,"data":"loss_mask        shape=(4, 2) dtype=torch.float32\n"}
+,{"stream_name":"stdout","time":91.632120893,"data":"group_index      shape=(4,) dtype=torch.int64\n"}
+,{"stream_name":"stdout","time":91.632125924,"data":"subset_index     shape=(4,) dtype=torch.int64\n"}
+,{"stream_name":"stdout","time":91.63213048,"data":"→ labels 是 [B, 2] 的 float 张量；pv 第 2 列由 loss_mask=0 屏蔽。\n"}
+,{"stream_name":"stdout","time":92.17803002,"data":"主干类型: XLMRobertaModel\n"}
+,{"stream_name":"stdout","time":92.17806549,"data":"config: hidden_size=64 num_attention_heads=4 attention_head_size=- head_dim=-\n"}
+,{"stream_name":"stdout","time":92.178071384,"data":"last_hidden_state shape: (1, 22, 64)\n"}
+,{"stream_name":"stdout","time":92.178098249,"data":"→ [batch, 序列长度, 隐层维度]。真正的「句子向量」还需要池化，这就是下面要做的。\n"}
+,{"stream_name":"stdout","time":92.206976784,"data":"from_pretrained 的精度参数名: torch_dtype\n"}
+,{"stream_name":"stderr","time":92.254936605,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":92.25498961,"data":"\n"}
+,{"stream_name":"stderr","time":92.254994578,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":92.608345765,"data":"[transformers] \u001b[1mXLMRobertaModel LOAD REPORT\u001b[0m from: /root/.cache/huggingface/hub/models--FacebookAI--xlm-roberta-large/snapshots/c23d21b0620b635a76227c604d44e43a9f0ee389\n"}
+,{"stream_name":"stderr","time":92.608374291,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":92.608379006,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":92.608382648,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":92.608386244,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":92.608389743,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":92.60839321,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":92.60839671,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":92.608400252,"data":"\n"}
+,{"stream_name":"stderr","time":92.608403628,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":92.608407078,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":92.608411125,"data":"\n"}
+,{"stream_name":"stderr","time":92.60841466,"data":"[transformers] \u001b[1mXLMRobertaModel LOAD REPORT\u001b[0m from: /root/.cache/huggingface/hub/models--FacebookAI--xlm-roberta-large/snapshots/c23d21b0620b635a76227c604d44e43a9f0ee389\n"}
+,{"stream_name":"stderr","time":92.608418397,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":92.608421918,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":92.608425395,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":92.608428915,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":92.608432358,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":92.60843589,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":92.608439432,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":92.608442947,"data":"\n"}
+,{"stream_name":"stderr","time":92.60844621,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":92.608449622,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":92.811725406,"data":"主干加载成功: FacebookAI/xlm-roberta-large | attn_implementation=sdpa\n"}
+,{"stream_name":"stdout","time":93.441899449,"data":"主干       : FacebookAI/xlm-roberta-large（SMOKE=False）\n"}
+,{"stream_name":"stdout","time":93.441937715,"data":"池化方式   : mean（全句掩码均值；冻结配方）\n"}
+,{"stream_name":"stdout","time":93.441942072,"data":"读出头     : Linear(1024 → 2)，2.0K 参数\n"}
+,{"stream_name":"stdout","time":93.441945497,"data":"总参数     : 559.9M | 设备: cuda\n"}
+,{"stream_name":"stdout","time":95.032820361,"data":"前向 logits shape: (2, 2) | 是否含 NaN: False\n"}
+,{"stream_name":"stdout","time":95.032852593,"data":"→ 前向自检通过\n"}
+,{"stream_name":"stdout","time":95.079622047,"data":"type-level 基线：指标1 Spearman = 0.786 | 指标3 RMSE = 0.517\n"}
+,{"stream_name":"stdout","time":95.07965113,"data":"组内预测 std 的唯一取值个数 = 1（0 表示每个目标内完全相同）\n"}
+,{"stream_name":"stdout","time":95.079658625,"data":"→ 指标 2 的输入是常数数组，相关系数**未定义（nan）**：该系统在指标 2 上直接出局。\n"}
+,{"stream_name":"stdout","time":95.07966387,"data":"→ 这就是为什么本任务必须「逐例句预测」，不能先聚合成目标级分数再回归。\n"}
+,{"stream_name":"stdout","time":95.177911075,"data":"① 完美预测      : 指标1=1.000 指标2=1.000 RMSE=0.000  ✓\n"}
+,{"stream_name":"stdout","time":95.177939546,"data":"② 常数预测      : 指标1=nan 指标2=nan（未定义）              ✓\n"}
+,{"stream_name":"stdout","time":95.18396729,"data":"③ 反向预测      : 指标1=-1.000                              ✓\n"}
+,{"stream_name":"stdout","time":95.183985446,"data":"④ 人工 std 恒为 0: 指标2=nan（被解释变量无方差）           ✓\n"}
+,{"stream_name":"stdout","time":95.18399084,"data":"→ 指标实现通过四组断言，接下来所有结果都由它产出。\n"}
+,{"stream_name":"stdout","time":95.253180791,"data":"transformers 兼容层: {'eval_key': 'eval_strategy', 'tokenizer_kw': 'processing_class', 'save_only_model': True}\n"}
+,{"stream_name":"stdout","time":95.344504626,"data":"huber（预测≈真值）   : 0.0\n"}
+,{"stream_name":"stdout","time":95.344529302,"data":"huber（偏差 ≈0.5）   : 0.16 （δ=1 内为二次段，误差线性放大 ⇒ 对离群标注稳健）\n"}
+,{"stream_name":"stdout","time":95.344535638,"data":"guard（组内 std 健康）: [0.0, 0.0, 0.0, 0.0] （⇒ 不触发）\n"}
+,{"stream_name":"stdout","time":95.344540525,"data":"guard（塌缩 std=0）   : [0.10112399607896805, 0.0, 1.123599886894226, 0.0] （⇒ 保险丝触发拉回）\n"}
+,{"stream_name":"stdout","time":95.344545792,"data":"→ 四个单模型训练均使用原始例句标签与 Huber 和 guard。\n"}
+,{"stream_name":"stdout","time":95.405051029,"data":"CompartmentTrainer / TargetGroupedSampler 已定义\n"}
+,{"stream_name":"stdout","time":101.819120779,"data":"Train: 7875 rows and 981 targets. New holdout: 1950 rows and 240 targets. Overlap with the historical holdout: 0.\n"}
+,{"stream_name":"stdout","time":108.226396375,"data":"Outer train: 7919 rows, 981 targets\n"}
+,{"stream_name":"stdout","time":108.227412051,"data":"Outer holdout: 1906 rows, 240 targets\n"}
+,{"stream_name":"stdout","time":108.248678447,"data":"Holdout overlap with both historical validations: 0\n"}
+,{"stream_name":"stdout","time":118.828831463,"data":"Teacher folds by rows: [879, 910, 875]\n"}
+,{"stream_name":"stdout","time":159.858325075,"data":"Evidence: 2655/2664 rows with modifier gloss; 20 literal relation clues; 1050 selected a non-first modifier sense.\n"}
+,{"stream_name":"stdout","time":160.445355541,"data":"Matched true example: \u003cs\u003e MWE: Traubensaft | Context: Auf dem Weg nach Hause mache ich einen Zwischenstopp beim Toom-Markt und kaufe mir ein paar Flaschen 100% igen roten [[Traubensaft]]; das soll ja gut für 's Blut sein... zumindest falsch machen kann ich damit nix.\u003c/s\u003e\u003c/s\u003e\u003cmask\u003e Modifikator „Traube“.\u003cmask\u003e Kopf „Saft“. Modifier sense: grape. Compound paraphrase: grape juice.\u003c/s\u003e\n"}
+,{"stream_name":"stdout","time":160.445394681,"data":"Matched shuffled example: \u003cs\u003e MWE: Traubensaft | Context: Auf dem Weg nach Hause mache ich einen Zwischenstopp beim Toom-Markt und kaufe mir ein paar Flaschen 100% igen roten [[Traubensaft]]; das soll ja gut für 's Blut sein... zumindest falsch machen kann ich damit nix.\u003c/s\u003e\u003c/s\u003e\u003cmask\u003e Modifikator „Traube“.\u003cmask\u003e Kopf „Saft“. Modifier sense: depression , low ( area of comparatively low air pressure ).\u003c/s\u003e\n"}
+,{"stream_name":"stdout","time":160.545953663,"data":"Pair KL sends gradients toward the teacher ordering and vanishes for matching probabilities.\n"}
+,{"stream_name":"stdout","time":161.641324928,"data":"Teacher fold 0: matched evidence 1714/1785 fit rows and 826/879 held rows\n"}
+,{"stream_name":"stderr","time":161.934084011,"data":"[transformers] \u001b[1mXLMRobertaModel LOAD REPORT\u001b[0m from: /root/.cache/huggingface/hub/models--FacebookAI--xlm-roberta-large/snapshots/c23d21b0620b635a76227c604d44e43a9f0ee389\n"}
+,{"stream_name":"stderr","time":161.934113854,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":161.934118391,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":161.934121766,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":161.934125086,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":161.934128379,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":161.934131928,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":161.934136729,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":161.934139882,"data":"\n"}
+,{"stream_name":"stderr","time":161.934143152,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":161.934148056,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":161.934151755,"data":"\n"}
+,{"stream_name":"stderr","time":161.934155519,"data":"[transformers] \u001b[1mXLMRobertaModel LOAD REPORT\u001b[0m from: /root/.cache/huggingface/hub/models--FacebookAI--xlm-roberta-large/snapshots/c23d21b0620b635a76227c604d44e43a9f0ee389\n"}
+,{"stream_name":"stderr","time":161.934160066,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":161.934163701,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":161.934167162,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":161.934170793,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":161.934174517,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":161.93417807,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":161.934181364,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":161.934184611,"data":"\n"}
+,{"stream_name":"stderr","time":161.934187823,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":161.934190968,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":162.135525879,"data":"主干加载成功: FacebookAI/xlm-roberta-large | attn_implementation=sdpa\n"}
+,{"stream_name":"stdout","time":163.02434756,"data":"   口径自检 ✓ 有效 batch = 16×4 = 64 | 每轮批数 112 | 总更新步 112 | warmup 11 步（占 9.8%）\n"}
+,{"stream_name":"stdout","time":163.02438245,"data":"teacher_true_fold0: rows=1785, microbatch=16, accumulation=4, batches=112, planned_update_steps=112\n"}
+,{"stream_name":"stdout","time":240.269600444,"data":"{'loss': '2.452', 'grad_norm': '47.48', 'learning_rate': '1.347e-05', 'epoch': '1.786'}\n"}
+,{"stream_name":"stdout","time":316.796133494,"data":"{'loss': '1.252', 'grad_norm': '17.21', 'learning_rate': '3.564e-06', 'epoch': '3.571'}\n"}
+,{"stream_name":"stdout","time":334.889383911,"data":"{'train_runtime': '171.6', 'train_samples_per_second': '41.6', 'train_steps_per_second': '0.653', 'train_loss': '1.763', 'epoch': '4'}\n"}
+,{"stream_name":"stdout","time":340.03934774,"data":"teacher_true_fold0: finished at 112 optimizer steps, loss=1.762651, peak_allocated_GiB=7.30\n"}
+,{"stream_name":"stderr","time":341.375152297,"data":"[transformers] \u001b[1mXLMRobertaModel LOAD REPORT\u001b[0m from: /root/.cache/huggingface/hub/models--FacebookAI--xlm-roberta-large/snapshots/c23d21b0620b635a76227c604d44e43a9f0ee389\n"}
+,{"stream_name":"stderr","time":341.375180497,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":341.375185818,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":341.375192037,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":341.375199439,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":341.375204258,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":341.375224274,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":341.375229092,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":341.37523364,"data":"\n"}
+,{"stream_name":"stderr","time":341.375237962,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":341.375242402,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":341.375265147,"data":"\n"}
+,{"stream_name":"stderr","time":341.375270039,"data":"[transformers] \u001b[1mXLMRobertaModel LOAD REPORT\u001b[0m from: /root/.cache/huggingface/hub/models--FacebookAI--xlm-roberta-large/snapshots/c23d21b0620b635a76227c604d44e43a9f0ee389\n"}
+,{"stream_name":"stderr","time":341.375274864,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":341.375279009,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":341.375283155,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":341.375287323,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":341.375291605,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":341.375295711,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":341.375299807,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":341.375304415,"data":"\n"}
+,{"stream_name":"stderr","time":341.375308859,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":341.375313972,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":341.576877718,"data":"主干加载成功: FacebookAI/xlm-roberta-large | attn_implementation=sdpa\n"}
+,{"stream_name":"stdout","time":342.460234705,"data":"   口径自检 ✓ 有效 batch = 16×4 = 64 | 每轮批数 112 | 总更新步 112 | warmup 11 步（占 9.8%）\n"}
+,{"stream_name":"stdout","time":342.460291227,"data":"teacher_shuffled_fold0: rows=1785, microbatch=16, accumulation=4, batches=112, planned_update_steps=112\n"}
+,{"stream_name":"stdout","time":418.889802373,"data":"{'loss': '2.445', 'grad_norm': '64.8', 'learning_rate': '1.347e-05', 'epoch': '1.786'}\n"}
+,{"stream_name":"stdout","time":495.649689188,"data":"{'loss': '1.545', 'grad_norm': '30.9', 'learning_rate': '3.564e-06', 'epoch': '3.571'}\n"}
+,{"stream_name":"stdout","time":513.468035002,"data":"{'train_runtime': '170.8', 'train_samples_per_second': '41.81', 'train_steps_per_second': '0.656', 'train_loss': '1.945', 'epoch': '4'}\n"}
+,{"stream_name":"stdout","time":518.622455306,"data":"teacher_shuffled_fold0: finished at 112 optimizer steps, loss=1.944627, peak_allocated_GiB=7.30\n"}
+,{"stream_name":"stdout","time":520.489654213,"data":"Teacher fold 1: matched evidence 1692/1754 fit rows and 830/910 held rows\n"}
+,{"stream_name":"stderr","time":520.748535473,"data":"[transformers] \u001b[1mXLMRobertaModel LOAD REPORT\u001b[0m from: /root/.cache/huggingface/hub/models--FacebookAI--xlm-roberta-large/snapshots/c23d21b0620b635a76227c604d44e43a9f0ee389\n"}
+,{"stream_name":"stderr","time":520.748573227,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":520.748579815,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":520.748585354,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":520.748590523,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":520.748595708,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":520.748600686,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":520.748605595,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":520.748610729,"data":"\n"}
+,{"stream_name":"stderr","time":520.748615538,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":520.748620122,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":520.748625738,"data":"\n"}
+,{"stream_name":"stderr","time":520.748630534,"data":"[transformers] \u001b[1mXLMRobertaModel LOAD REPORT\u001b[0m from: /root/.cache/huggingface/hub/models--FacebookAI--xlm-roberta-large/snapshots/c23d21b0620b635a76227c604d44e43a9f0ee389\n"}
+,{"stream_name":"stderr","time":520.748636061,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":520.748641406,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":520.74864663,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":520.748651632,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":520.748656733,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":520.748662277,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":520.7486673,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":520.748672316,"data":"\n"}
+,{"stream_name":"stderr","time":520.74867711,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":520.748682038,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":520.949809527,"data":"主干加载成功: FacebookAI/xlm-roberta-large | attn_implementation=sdpa\n"}
+,{"stream_name":"stdout","time":521.56383407,"data":"   口径自检 ✓ 有效 batch = 16×4 = 64 | 每轮批数 110 | 总更新步 112 | warmup 11 步（占 9.8%）\n"}
+,{"stream_name":"stdout","time":521.563861714,"data":"teacher_true_fold1: rows=1754, microbatch=16, accumulation=4, batches=110, planned_update_steps=112\n"}
+,{"stream_name":"stdout","time":598.507882065,"data":"{'loss': '2.417', 'grad_norm': '30.34', 'learning_rate': '1.347e-05', 'epoch': '1.8'}\n"}
+,{"stream_name":"stdout","time":675.49844995,"data":"{'loss': '1.189', 'grad_norm': '30.04', 'learning_rate': '3.564e-06', 'epoch': '3.582'}\n"}
+,{"stream_name":"stdout","time":693.399948319,"data":"{'train_runtime': '171.3', 'train_samples_per_second': '40.96', 'train_steps_per_second': '0.654', 'train_loss': '1.716', 'epoch': '4'}\n"}
+,{"stream_name":"stdout","time":698.525516061,"data":"teacher_true_fold1: finished at 112 optimizer steps, loss=1.715918, peak_allocated_GiB=7.17\n"}
+,{"stream_name":"stderr","time":699.955651094,"data":"[transformers] \u001b[1mXLMRobertaModel LOAD REPORT\u001b[0m from: /root/.cache/huggingface/hub/models--FacebookAI--xlm-roberta-large/snapshots/c23d21b0620b635a76227c604d44e43a9f0ee389\n"}
+,{"stream_name":"stderr","time":699.955682262,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":699.955687673,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":699.955692192,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":699.955696712,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":699.955701194,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":699.9557057,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":699.955710054,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":699.955714478,"data":"\n"}
+,{"stream_name":"stderr","time":699.955718723,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":699.955723032,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":699.955727817,"data":"\n"}
+,{"stream_name":"stderr","time":699.955732154,"data":"[transformers] \u001b[1mXLMRobertaModel LOAD REPORT\u001b[0m from: /root/.cache/huggingface/hub/models--FacebookAI--xlm-roberta-large/snapshots/c23d21b0620b635a76227c604d44e43a9f0ee389\n"}
+,{"stream_name":"stderr","time":699.955737317,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":699.955741679,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":699.955746107,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":699.955750473,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":699.955754912,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":699.955759319,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":699.955763631,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":699.955767996,"data":"\n"}
+,{"stream_name":"stderr","time":699.955772445,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":699.955776755,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":700.158869656,"data":"主干加载成功: FacebookAI/xlm-roberta-large | attn_implementation=sdpa\n"}
+,{"stream_name":"stdout","time":701.032786139,"data":"   口径自检 ✓ 有效 batch = 16×4 = 64 | 每轮批数 110 | 总更新步 112 | warmup 11 步（占 9.8%）\n"}
+,{"stream_name":"stdout","time":701.032818144,"data":"teacher_shuffled_fold1: rows=1754, microbatch=16, accumulation=4, batches=110, planned_update_steps=112\n"}
+,{"stream_name":"stdout","time":777.668676404,"data":"{'loss': '2.447', 'grad_norm': '13.87', 'learning_rate': '1.347e-05', 'epoch': '1.8'}\n"}
+,{"stream_name":"stdout","time":854.698763369,"data":"{'loss': '1.146', 'grad_norm': '24.81', 'learning_rate': '3.564e-06', 'epoch': '3.582'}\n"}
+,{"stream_name":"stdout","time":872.66603206,"data":"{'train_runtime': '171.4', 'train_samples_per_second': '40.94', 'train_steps_per_second': '0.653', 'train_loss': '1.712', 'epoch': '4'}\n"}
+,{"stream_name":"stdout","time":877.796564381,"data":"teacher_shuffled_fold1: finished at 112 optimizer steps, loss=1.712182, peak_allocated_GiB=7.17\n"}
+,{"stream_name":"stdout","time":879.618920281,"data":"Teacher fold 2: matched evidence 1682/1789 fit rows and 832/875 held rows\n"}
+,{"stream_name":"stderr","time":879.864482457,"data":"[transformers] \u001b[1mXLMRobertaModel LOAD REPORT\u001b[0m from: /root/.cache/huggingface/hub/models--FacebookAI--xlm-roberta-large/snapshots/c23d21b0620b635a76227c604d44e43a9f0ee389\n"}
+,{"stream_name":"stderr","time":879.864514965,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":879.864521577,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":879.864527151,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":879.864532292,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":879.864536862,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":879.864541659,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":879.864546268,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":879.864551272,"data":"\n"}
+,{"stream_name":"stderr","time":879.864555937,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":879.864560347,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":879.864565525,"data":"\n"}
+,{"stream_name":"stderr","time":879.864570221,"data":"[transformers] \u001b[1mXLMRobertaModel LOAD REPORT\u001b[0m from: /root/.cache/huggingface/hub/models--FacebookAI--xlm-roberta-large/snapshots/c23d21b0620b635a76227c604d44e43a9f0ee389\n"}
+,{"stream_name":"stderr","time":879.86457555,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":879.864580507,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":879.864585008,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":879.864589762,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":879.864594508,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":879.864599282,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":879.864604132,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":879.864608742,"data":"\n"}
+,{"stream_name":"stderr","time":879.864613364,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":879.864617965,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":880.065757863,"data":"主干加载成功: FacebookAI/xlm-roberta-large | attn_implementation=sdpa\n"}
+,{"stream_name":"stdout","time":880.940694407,"data":"   口径自检 ✓ 有效 batch = 16×4 = 64 | 每轮批数 112 | 总更新步 112 | warmup 11 步（占 9.8%）\n"}
+,{"stream_name":"stdout","time":880.94073756,"data":"teacher_true_fold2: rows=1789, microbatch=16, accumulation=4, batches=112, planned_update_steps=112\n"}
+,{"stream_name":"stdout","time":957.593530391,"data":"{'loss': '2.547', 'grad_norm': '13.29', 'learning_rate': '1.347e-05', 'epoch': '1.786'}\n"}
+,{"stream_name":"stdout","time":1034.733303703,"data":"{'loss': '1.275', 'grad_norm': '20.76', 'learning_rate': '3.564e-06', 'epoch': '3.571'}\n"}
+,{"stream_name":"stdout","time":1053.189441559,"data":"{'train_runtime': '172', 'train_samples_per_second': '41.6', 'train_steps_per_second': '0.651', 'train_loss': '1.812', 'epoch': '4'}\n"}
+,{"stream_name":"stdout","time":1058.245673873,"data":"teacher_true_fold2: finished at 112 optimizer steps, loss=1.811534, peak_allocated_GiB=7.30\n"}
+,{"stream_name":"stderr","time":1059.662817868,"data":"[transformers] \u001b[1mXLMRobertaModel LOAD REPORT\u001b[0m from: /root/.cache/huggingface/hub/models--FacebookAI--xlm-roberta-large/snapshots/c23d21b0620b635a76227c604d44e43a9f0ee389\n"}
+,{"stream_name":"stderr","time":1059.662850153,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":1059.662855984,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":1059.662860289,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1059.662864349,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1059.662868164,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1059.662872208,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1059.662876883,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1059.662881611,"data":"\n"}
+,{"stream_name":"stderr","time":1059.662886199,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":1059.662890482,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":1059.662895648,"data":"\n"}
+,{"stream_name":"stderr","time":1059.662900408,"data":"[transformers] \u001b[1mXLMRobertaModel LOAD REPORT\u001b[0m from: /root/.cache/huggingface/hub/models--FacebookAI--xlm-roberta-large/snapshots/c23d21b0620b635a76227c604d44e43a9f0ee389\n"}
+,{"stream_name":"stderr","time":1059.662905606,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":1059.66291011,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":1059.662914766,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1059.662919206,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1059.662924059,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1059.662928793,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1059.662933543,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1059.662938341,"data":"\n"}
+,{"stream_name":"stderr","time":1059.662942649,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":1059.662947304,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":1059.864845131,"data":"主干加载成功: FacebookAI/xlm-roberta-large | attn_implementation=sdpa\n"}
+,{"stream_name":"stdout","time":1060.466613368,"data":"   口径自检 ✓ 有效 batch = 16×4 = 64 | 每轮批数 112 | 总更新步 112 | warmup 11 步（占 9.8%）\n"}
+,{"stream_name":"stdout","time":1060.466643323,"data":"teacher_shuffled_fold2: rows=1789, microbatch=16, accumulation=4, batches=112, planned_update_steps=112\n"}
+,{"stream_name":"stdout","time":1137.380784719,"data":"{'loss': '2.533', 'grad_norm': '33.74', 'learning_rate': '1.347e-05', 'epoch': '1.786'}\n"}
+,{"stream_name":"stdout","time":1214.485023076,"data":"{'loss': '1.18', 'grad_norm': '27.92', 'learning_rate': '3.564e-06', 'epoch': '3.571'}\n"}
+,{"stream_name":"stdout","time":1232.821787766,"data":"{'train_runtime': '171.8', 'train_samples_per_second': '41.65', 'train_steps_per_second': '0.652', 'train_loss': '1.761', 'epoch': '4'}\n"}
+,{"stream_name":"stdout","time":1237.880280381,"data":"teacher_shuffled_fold2: finished at 112 optimizer steps, loss=1.761256, peak_allocated_GiB=7.30\n"}
+,{"stream_name":"stdout","time":1239.277769373,"data":"Teacher gate: {\"proceed\": true, \"covered_targets\": 357, \"target_count\": 370, \"training_pair_pool\": 21067, \"scored_pairs\": 7881, \"pair_accuracy\": {\"true\": 0.6495368608044665, \"shuffled\": 0.5987184367466057}, \"pair_accuracy_delta\": 0.050818424057860676, \"paired_ci_95\": [-8.479338221990334e-05, 0.10174854474076078], \"target_spearman\": {\"true\": 0.16887979004129972, \"shuffled\": 0.13012512804013704}, \"target_spearman_delta\": 0.038754662001162676, \"smoke\": false, \"glossary_sha256\": \"5ab6bffd9d3c858b0f45902e814b9f6a60ff9090186cb6b043f29aa487140361\"}\n"}
+,{"stream_name":"stderr","time":1239.630158902,"data":"[transformers] \u001b[1mXLMRobertaModel LOAD REPORT\u001b[0m from: /root/.cache/huggingface/hub/models--FacebookAI--xlm-roberta-large/snapshots/c23d21b0620b635a76227c604d44e43a9f0ee389\n"}
+,{"stream_name":"stderr","time":1239.630192746,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":1239.630199149,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":1239.630204673,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1239.630210253,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1239.630214943,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1239.630220006,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1239.630225004,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1239.630229915,"data":"\n"}
+,{"stream_name":"stderr","time":1239.630234809,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":1239.63025803,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":1239.63026404,"data":"\n"}
+,{"stream_name":"stderr","time":1239.630268864,"data":"[transformers] \u001b[1mXLMRobertaModel LOAD REPORT\u001b[0m from: /root/.cache/huggingface/hub/models--FacebookAI--xlm-roberta-large/snapshots/c23d21b0620b635a76227c604d44e43a9f0ee389\n"}
+,{"stream_name":"stderr","time":1239.630274118,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":1239.630279158,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":1239.630283552,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1239.630288391,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1239.630293574,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1239.63029857,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1239.63030357,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1239.630308506,"data":"\n"}
+,{"stream_name":"stderr","time":1239.630313286,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":1239.630332054,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":1239.831417714,"data":"主干加载成功: FacebookAI/xlm-roberta-large | attn_implementation=sdpa\n"}
+,{"stream_name":"stdout","time":1240.48861566,"data":"   口径自检 ✓ 有效 batch = 16×4 = 64 | 每轮批数 495 | 总更新步 496 | warmup 49 步（占 9.9%）\n"}
+,{"stream_name":"stdout","time":1241.064939681,"data":"base: rows=7919, microbatch=16, accumulation=4, batches=495, planned_update_steps=496\n"}
+,{"stream_name":"stdout","time":1298.927149908,"data":"{'loss': '2.824', 'grad_norm': '34.46', 'learning_rate': '1.755e-05', 'epoch': '0.404'}\n"}
+,{"stream_name":"stdout","time":1357.52104192,"data":"{'loss': '1.873', 'grad_norm': '31.29', 'learning_rate': '1.803e-05', 'epoch': '0.8081'}\n"}
+,{"stream_name":"stdout","time":1415.365895144,"data":"{'loss': '1.579', 'grad_norm': '19.36', 'learning_rate': '1.584e-05', 'epoch': '1.21'}\n"}
+,{"stream_name":"stdout","time":1474.020282298,"data":"{'loss': '1.336', 'grad_norm': '17.19', 'learning_rate': '1.36e-05', 'epoch': '1.614'}\n"}
+,{"stream_name":"stdout","time":1532.41631577,"data":"{'loss': '1.189', 'grad_norm': '30.19', 'learning_rate': '1.136e-05', 'epoch': '2.016'}\n"}
+,{"stream_name":"stdout","time":1590.77533818,"data":"{'loss': '0.9179', 'grad_norm': '31.36', 'learning_rate': '9.128e-06', 'epoch': '2.42'}\n"}
+,{"stream_name":"stdout","time":1649.74986853,"data":"{'loss': '0.8671', 'grad_norm': '21.23', 'learning_rate': '6.89e-06', 'epoch': '2.824'}\n"}
+,{"stream_name":"stdout","time":1707.985281962,"data":"{'loss': '0.7525', 'grad_norm': '18.66', 'learning_rate': '4.653e-06', 'epoch': '3.226'}\n"}
+,{"stream_name":"stdout","time":1766.349816847,"data":"{'loss': '0.6704', 'grad_norm': '39.49', 'learning_rate': '2.416e-06', 'epoch': '3.63'}\n"}
+,{"stream_name":"stdout","time":1819.928097588,"data":"{'train_runtime': '578.5', 'train_samples_per_second': '54.75', 'train_steps_per_second': '0.857', 'train_loss': '1.27', 'epoch': '4'}\n"}
+,{"stream_name":"stdout","time":1827.042699669,"data":"base: finished at 496 optimizer steps, loss=1.270340, peak_allocated_GiB=6.55\n"}
+,{"stream_name":"stderr","time":1829.999549989,"data":"[transformers] \u001b[1mXLMRobertaModel LOAD REPORT\u001b[0m from: /root/.cache/huggingface/hub/models--FacebookAI--xlm-roberta-large/snapshots/c23d21b0620b635a76227c604d44e43a9f0ee389\n"}
+,{"stream_name":"stderr","time":1829.999583305,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":1829.99958871,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":1829.999593417,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1829.999597902,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1829.99960268,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1829.999606988,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1829.999611239,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1829.999615734,"data":"\n"}
+,{"stream_name":"stderr","time":1829.99961986,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":1829.999624154,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":1829.999629063,"data":"\n"}
+,{"stream_name":"stderr","time":1829.999633265,"data":"[transformers] \u001b[1mXLMRobertaModel LOAD REPORT\u001b[0m from: /root/.cache/huggingface/hub/models--FacebookAI--xlm-roberta-large/snapshots/c23d21b0620b635a76227c604d44e43a9f0ee389\n"}
+,{"stream_name":"stderr","time":1829.999651793,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":1829.999655567,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":1829.999659105,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1829.999662633,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1829.999666473,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1829.999670053,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1829.999673513,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":1829.99967705,"data":"\n"}
+,{"stream_name":"stderr","time":1829.999680269,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":1829.999683685,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":1830.203268599,"data":"主干加载成功: FacebookAI/xlm-roberta-large | attn_implementation=sdpa\n"}
+,{"stream_name":"stdout","time":1830.860027652,"data":"   口径自检 ✓ 有效 batch = 16×4 = 64 | 每轮批数 495 | 总更新步 496 | warmup 49 步（占 9.9%）\n"}
+,{"stream_name":"stdout","time":1831.452506067,"data":"seed43: rows=7919, microbatch=16, accumulation=4, batches=495, planned_update_steps=496\n"}
+,{"stream_name":"stdout","time":1889.203309217,"data":"{'loss': '3.202', 'grad_norm': '31.44', 'learning_rate': '1.755e-05', 'epoch': '0.404'}\n"}
+,{"stream_name":"stdout","time":1948.380547571,"data":"{'loss': '1.815', 'grad_norm': '50.03', 'learning_rate': '1.803e-05', 'epoch': '0.8081'}\n"}
+,{"stream_name":"stdout","time":2006.197184138,"data":"{'loss': '1.571', 'grad_norm': '39.66', 'learning_rate': '1.579e-05', 'epoch': '1.21'}\n"}
+,{"stream_name":"stdout","time":2064.663795613,"data":"{'loss': '1.344', 'grad_norm': '56.81', 'learning_rate': '1.356e-05', 'epoch': '1.614'}\n"}
+,{"stream_name":"stdout","time":2123.332279308,"data":"{'loss': '1.211', 'grad_norm': '19.52', 'learning_rate': '1.132e-05', 'epoch': '2.016'}\n"}
+,{"stream_name":"stdout","time":2181.698734546,"data":"{'loss': '0.8613', 'grad_norm': '25.76', 'learning_rate': '9.083e-06', 'epoch': '2.42'}\n"}
+,{"stream_name":"stdout","time":2240.162278042,"data":"{'loss': '0.9493', 'grad_norm': '23.09', 'learning_rate': '6.846e-06', 'epoch': '2.824'}\n"}
+,{"stream_name":"stdout","time":2298.241287544,"data":"{'loss': '0.7831', 'grad_norm': '13.05', 'learning_rate': '4.609e-06', 'epoch': '3.226'}\n"}
+,{"stream_name":"stdout","time":2356.76241981,"data":"{'loss': '0.6602', 'grad_norm': '12.31', 'learning_rate': '2.371e-06', 'epoch': '3.63'}\n"}
+,{"stream_name":"stdout","time":2410.065001901,"data":"{'train_runtime': '578.3', 'train_samples_per_second': '54.78', 'train_steps_per_second': '0.858', 'train_loss': '1.314', 'epoch': '4'}\n"}
+,{"stream_name":"stdout","time":2417.135069755,"data":"seed43: finished at 496 optimizer steps, loss=1.313998, peak_allocated_GiB=6.55\n"}
+,{"stream_name":"stderr","time":2420.304789555,"data":"[transformers] \u001b[1mXLMRobertaModel LOAD REPORT\u001b[0m from: /root/.cache/huggingface/hub/models--FacebookAI--xlm-roberta-large/snapshots/c23d21b0620b635a76227c604d44e43a9f0ee389\n"}
+,{"stream_name":"stderr","time":2420.304820767,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":2420.304826117,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":2420.304830696,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":2420.304848789,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":2420.304852771,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":2420.304856219,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":2420.3048598,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":2420.304863359,"data":"\n"}
+,{"stream_name":"stderr","time":2420.304866696,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":2420.304870128,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":2420.304874121,"data":"\n"}
+,{"stream_name":"stderr","time":2420.304877483,"data":"[transformers] \u001b[1mXLMRobertaModel LOAD REPORT\u001b[0m from: /root/.cache/huggingface/hub/models--FacebookAI--xlm-roberta-large/snapshots/c23d21b0620b635a76227c604d44e43a9f0ee389\n"}
+,{"stream_name":"stderr","time":2420.304881612,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":2420.304885078,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":2420.304888581,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":2420.304892126,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":2420.304895607,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":2420.304899173,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":2420.304902683,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":2420.304913216,"data":"\n"}
+,{"stream_name":"stderr","time":2420.304916713,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":2420.304920086,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":2420.508103267,"data":"主干加载成功: FacebookAI/xlm-roberta-large | attn_implementation=sdpa\n"}
+,{"stream_name":"stdout","time":2421.15913277,"data":"   口径自检 ✓ 有效 batch = 16×4 = 64 | 每轮批数 495 | 总更新步 496 | warmup 49 步（占 9.9%）\n"}
+,{"stream_name":"stdout","time":2421.748861939,"data":"mlm_fields: rows=7919, microbatch=16, accumulation=4, batches=495, planned_update_steps=496\n"}
+,{"stream_name":"stdout","time":2485.221075694,"data":"{'loss': '2.491', 'grad_norm': '32.15', 'learning_rate': '1.796e-05', 'epoch': '0.404'}\n"}
+,{"stream_name":"stdout","time":2549.060184583,"data":"{'loss': '1.883', 'grad_norm': '9.353', 'learning_rate': '1.799e-05', 'epoch': '0.8081'}\n"}
+,{"stream_name":"stdout","time":2612.300785276,"data":"{'loss': '1.797', 'grad_norm': '13.7', 'learning_rate': '1.575e-05', 'epoch': '1.21'}\n"}
+,{"stream_name":"stdout","time":2676.157532558,"data":"{'loss': '1.507', 'grad_norm': '17.63', 'learning_rate': '1.351e-05', 'epoch': '1.614'}\n"}
+,{"stream_name":"stdout","time":2739.834524805,"data":"{'loss': '1.37', 'grad_norm': '33.71', 'learning_rate': '1.128e-05', 'epoch': '2.016'}\n"}
+,{"stream_name":"stdout","time":2803.418086784,"data":"{'loss': '1.156', 'grad_norm': '32.19', 'learning_rate': '9.038e-06', 'epoch': '2.42'}\n"}
+,{"stream_name":"stdout","time":2867.557960007,"data":"{'loss': '1.033', 'grad_norm': '37.23', 'learning_rate': '6.801e-06', 'epoch': '2.824'}\n"}
+,{"stream_name":"stdout","time":2931.061709659,"data":"{'loss': '0.9103', 'grad_norm': '19.56', 'learning_rate': '4.564e-06', 'epoch': '3.226'}\n"}
+,{"stream_name":"stdout","time":2994.885841224,"data":"{'loss': '0.8137', 'grad_norm': '23.67', 'learning_rate': '2.327e-06', 'epoch': '3.63'}\n"}
+,{"stream_name":"stdout","time":3053.710150363,"data":"{'train_runtime': '631.6', 'train_samples_per_second': '50.15', 'train_steps_per_second': '0.785', 'train_loss': '1.382', 'epoch': '4'}\n"}
+,{"stream_name":"stdout","time":3061.835326901,"data":"mlm_fields: finished at 496 optimizer steps, loss=1.382284, peak_allocated_GiB=6.80\n"}
+,{"stream_name":"stderr","time":3065.032010346,"data":"[transformers] \u001b[1mXLMRobertaModel LOAD REPORT\u001b[0m from: /root/.cache/huggingface/hub/models--FacebookAI--xlm-roberta-large/snapshots/c23d21b0620b635a76227c604d44e43a9f0ee389\n"}
+,{"stream_name":"stderr","time":3065.032049124,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":3065.032054671,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":3065.032060743,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3065.032069407,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3065.032072419,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3065.032075256,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3065.032078042,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3065.032080823,"data":"\n"}
+,{"stream_name":"stderr","time":3065.032083441,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":3065.032086165,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":3065.032089258,"data":"\n"}
+,{"stream_name":"stderr","time":3065.032091909,"data":"[transformers] \u001b[1mXLMRobertaModel LOAD REPORT\u001b[0m from: /root/.cache/huggingface/hub/models--FacebookAI--xlm-roberta-large/snapshots/c23d21b0620b635a76227c604d44e43a9f0ee389\n"}
+,{"stream_name":"stderr","time":3065.032094975,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":3065.032097674,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":3065.032100412,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3065.032103071,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3065.032105726,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3065.032108385,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3065.032111117,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3065.032113812,"data":"\n"}
+,{"stream_name":"stderr","time":3065.032116404,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":3065.032119066,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":3065.233368596,"data":"主干加载成功: FacebookAI/xlm-roberta-large | attn_implementation=sdpa\n"}
+,{"stream_name":"stdout","time":3065.882903725,"data":"   口径自检 ✓ 有效 batch = 16×4 = 64 | 每轮批数 495 | 总更新步 496 | warmup 49 步（占 9.9%）\n"}
+,{"stream_name":"stdout","time":3066.145901723,"data":"shuffled_fixed: rows=7919, microbatch=16, accumulation=4, batches=495, planned_update_steps=496\n"}
+,{"stream_name":"stdout","time":3066.544780453,"data":"shuffled_fixed: epoch 1, 124 paired updates, student refresh=False\n"}
+,{"stream_name":"stdout","time":3135.171304535,"data":"{'loss': '2.524', 'grad_norm': '26.46', 'learning_rate': '1.796e-05', 'epoch': '0.404'}\n"}
+,{"stream_name":"stdout","time":3204.103741649,"data":"{'loss': '1.914', 'grad_norm': '11.95', 'learning_rate': '1.799e-05', 'epoch': '0.8081'}\n"}
+,{"stream_name":"stdout","time":3236.475590552,"data":"shuffled_fixed: epoch 2, 124 paired updates, student refresh=False\n"}
+,{"stream_name":"stdout","time":3272.392790675,"data":"{'loss': '1.824', 'grad_norm': '14.51', 'learning_rate': '1.575e-05', 'epoch': '1.21'}\n"}
+,{"stream_name":"stdout","time":3341.070457259,"data":"{'loss': '1.57', 'grad_norm': '14.32', 'learning_rate': '1.351e-05', 'epoch': '1.614'}\n"}
+,{"stream_name":"stdout","time":3406.726748315,"data":"shuffled_fixed: epoch 3, 124 paired updates, student refresh=False\n"}
+,{"stream_name":"stdout","time":3409.725891432,"data":"{'loss': '1.331', 'grad_norm': '44.47', 'learning_rate': '1.128e-05', 'epoch': '2.016'}\n"}
+,{"stream_name":"stdout","time":3478.399707133,"data":"{'loss': '1.132', 'grad_norm': '37.57', 'learning_rate': '9.038e-06', 'epoch': '2.42'}\n"}
+,{"stream_name":"stdout","time":3547.45327776,"data":"{'loss': '1.051', 'grad_norm': '21.74', 'learning_rate': '6.801e-06', 'epoch': '2.824'}\n"}
+,{"stream_name":"stdout","time":3577.309724383,"data":"shuffled_fixed: epoch 4, 124 paired updates, student refresh=False\n"}
+,{"stream_name":"stdout","time":3616.028792122,"data":"{'loss': '0.9195', 'grad_norm': '21.43', 'learning_rate': '4.564e-06', 'epoch': '3.226'}\n"}
+,{"stream_name":"stdout","time":3684.782996997,"data":"{'loss': '0.8308', 'grad_norm': '22.18', 'learning_rate': '2.327e-06', 'epoch': '3.63'}\n"}
+,{"stream_name":"stdout","time":3747.865357123,"data":"{'train_runtime': '681.1', 'train_samples_per_second': '46.51', 'train_steps_per_second': '0.728', 'train_loss': '1.397', 'epoch': '4'}\n"}
+,{"stream_name":"stdout","time":3756.551019502,"data":"shuffled_fixed: finished at 496 optimizer steps, loss=1.397292, peak_allocated_GiB=6.80\n"}
+,{"stream_name":"stderr","time":3769.301982023,"data":"[transformers] \u001b[1mXLMRobertaModel LOAD REPORT\u001b[0m from: /root/.cache/huggingface/hub/models--FacebookAI--xlm-roberta-large/snapshots/c23d21b0620b635a76227c604d44e43a9f0ee389\n"}
+,{"stream_name":"stderr","time":3769.302018815,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":3769.302025139,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":3769.302030056,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3769.302035037,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3769.30204008,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3769.302045001,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3769.302049817,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3769.302054484,"data":"\n"}
+,{"stream_name":"stderr","time":3769.302059212,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":3769.302063715,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":3769.302069022,"data":"\n"}
+,{"stream_name":"stderr","time":3769.302073692,"data":"[transformers] \u001b[1mXLMRobertaModel LOAD REPORT\u001b[0m from: /root/.cache/huggingface/hub/models--FacebookAI--xlm-roberta-large/snapshots/c23d21b0620b635a76227c604d44e43a9f0ee389\n"}
+,{"stream_name":"stderr","time":3769.302079055,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":3769.302083841,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":3769.302088317,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3769.302106075,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3769.302109927,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3769.302113793,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3769.302117654,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":3769.302121363,"data":"\n"}
+,{"stream_name":"stderr","time":3769.302124934,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":3769.302128684,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":3769.502967884,"data":"主干加载成功: FacebookAI/xlm-roberta-large | attn_implementation=sdpa\n"}
+,{"stream_name":"stdout","time":3770.161403656,"data":"   口径自检 ✓ 有效 batch = 16×4 = 64 | 每轮批数 495 | 总更新步 496 | warmup 49 步（占 9.9%）\n"}
+,{"stream_name":"stdout","time":3770.701096804,"data":"true_fixed: rows=7919, microbatch=16, accumulation=4, batches=495, planned_update_steps=496\n"}
+,{"stream_name":"stdout","time":3770.83271408,"data":"true_fixed: epoch 1, 124 paired updates, student refresh=False\n"}
+,{"stream_name":"stdout","time":3839.770364198,"data":"{'loss': '2.528', 'grad_norm': '18.85', 'learning_rate': '1.796e-05', 'epoch': '0.404'}\n"}
+,{"stream_name":"stdout","time":3908.644490395,"data":"{'loss': '1.884', 'grad_norm': '11.09', 'learning_rate': '1.799e-05', 'epoch': '0.8081'}\n"}
+,{"stream_name":"stdout","time":3941.039844685,"data":"true_fixed: epoch 2, 124 paired updates, student refresh=False\n"}
+,{"stream_name":"stdout","time":3976.897816516,"data":"{'loss': '1.842', 'grad_norm': '10.44', 'learning_rate': '1.575e-05', 'epoch': '1.21'}\n"}
+,{"stream_name":"stdout","time":4045.743831769,"data":"{'loss': '1.569', 'grad_norm': '26.17', 'learning_rate': '1.351e-05', 'epoch': '1.614'}\n"}
+,{"stream_name":"stdout","time":4111.387075122,"data":"true_fixed: epoch 3, 124 paired updates, student refresh=False\n"}
+,{"stream_name":"stdout","time":4114.372840831,"data":"{'loss': '1.344', 'grad_norm': '24.03', 'learning_rate': '1.128e-05', 'epoch': '2.016'}\n"}
+,{"stream_name":"stdout","time":4182.916166721,"data":"{'loss': '1.207', 'grad_norm': '49.2', 'learning_rate': '9.038e-06', 'epoch': '2.42'}\n"}
+,{"stream_name":"stdout","time":4252.017849219,"data":"{'loss': '1.037', 'grad_norm': '32.75', 'learning_rate': '6.801e-06', 'epoch': '2.824'}\n"}
+,{"stream_name":"stdout","time":4281.852551631,"data":"true_fixed: epoch 4, 124 paired updates, student refresh=False\n"}
+,{"stream_name":"stdout","time":4320.468341854,"data":"{'loss': '0.9188', 'grad_norm': '34.14', 'learning_rate': '4.564e-06', 'epoch': '3.226'}\n"}
+,{"stream_name":"stdout","time":4389.326759007,"data":"{'loss': '0.8391', 'grad_norm': '35.04', 'learning_rate': '2.327e-06', 'epoch': '3.63'}\n"}
+,{"stream_name":"stdout","time":4452.773945637,"data":"{'train_runtime': '681.7', 'train_samples_per_second': '46.46', 'train_steps_per_second': '0.728', 'train_loss': '1.403', 'epoch': '4'}\n"}
+,{"stream_name":"stdout","time":4460.960372017,"data":"true_fixed: finished at 496 optimizer steps, loss=1.402825, peak_allocated_GiB=6.80\n"}
+,{"stream_name":"stderr","time":4474.214785575,"data":"[transformers] \u001b[1mXLMRobertaModel LOAD REPORT\u001b[0m from: /root/.cache/huggingface/hub/models--FacebookAI--xlm-roberta-large/snapshots/c23d21b0620b635a76227c604d44e43a9f0ee389\n"}
+,{"stream_name":"stderr","time":4474.214824308,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":4474.214830756,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":4474.214850383,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4474.214854464,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4474.214857989,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4474.214861389,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4474.214864788,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4474.214868212,"data":"\n"}
+,{"stream_name":"stderr","time":4474.214871553,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":4474.214875191,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":4474.214885986,"data":"\n"}
+,{"stream_name":"stderr","time":4474.214888557,"data":"[transformers] \u001b[1mXLMRobertaModel LOAD REPORT\u001b[0m from: /root/.cache/huggingface/hub/models--FacebookAI--xlm-roberta-large/snapshots/c23d21b0620b635a76227c604d44e43a9f0ee389\n"}
+,{"stream_name":"stderr","time":4474.214891245,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stderr","time":4474.214893591,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":4474.214895916,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4474.214898304,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4474.214900576,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4474.214902859,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4474.214905121,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":4474.214907423,"data":"\n"}
+,{"stream_name":"stderr","time":4474.214909637,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":4474.214911995,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":4474.415910947,"data":"主干加载成功: FacebookAI/xlm-roberta-large | attn_implementation=sdpa\n"}
+,{"stream_name":"stdout","time":4475.062053215,"data":"   口径自检 ✓ 有效 batch = 16×4 = 64 | 每轮批数 495 | 总更新步 496 | warmup 49 步（占 9.9%）\n"}
+,{"stream_name":"stdout","time":4475.614629535,"data":"true_dynamic: rows=7919, microbatch=16, accumulation=4, batches=495, planned_update_steps=496\n"}
+,{"stream_name":"stdout","time":4488.840274572,"data":"true_dynamic: epoch 1, 124 paired updates, student refresh=True\n"}
+,{"stream_name":"stdout","time":4557.359770661,"data":"{'loss': '2.549', 'grad_norm': '19.49', 'learning_rate': '1.755e-05', 'epoch': '0.404'}\n"}
+,{"stream_name":"stdout","time":4626.385334975,"data":"{'loss': '1.883', 'grad_norm': '10.82', 'learning_rate': '1.803e-05', 'epoch': '0.8081'}\n"}
+,{"stream_name":"stdout","time":4672.089905279,"data":"true_dynamic: epoch 2, 124 paired updates, student refresh=True\n"}
+,{"stream_name":"stdout","time":4708.051801478,"data":"{'loss': '1.86', 'grad_norm': '10.33', 'learning_rate': '1.579e-05', 'epoch': '1.21'}\n"}
+,{"stream_name":"stdout","time":4776.706944227,"data":"{'loss': '1.65', 'grad_norm': '33.01', 'learning_rate': '1.356e-05', 'epoch': '1.614'}\n"}
+,{"stream_name":"stdout","time":4855.803120819,"data":"true_dynamic: epoch 3, 124 paired updates, student refresh=True\n"}
+,{"stream_name":"stdout","time":4858.808905588,"data":"{'loss': '1.403', 'grad_norm': '65.99', 'learning_rate': '1.132e-05', 'epoch': '2.016'}\n"}
+,{"stream_name":"stdout","time":4927.266047974,"data":"{'loss': '1.232', 'grad_norm': '41.95', 'learning_rate': '9.083e-06', 'epoch': '2.42'}\n"}
+,{"stream_name":"stdout","time":4996.307377696,"data":"{'loss': '1.067', 'grad_norm': '30.14', 'learning_rate': '6.846e-06', 'epoch': '2.824'}\n"}
+,{"stream_name":"stdout","time":5039.425702624,"data":"true_dynamic: epoch 4, 124 paired updates, student refresh=True\n"}
+,{"stream_name":"stdout","time":5078.101113728,"data":"{'loss': '0.9586', 'grad_norm': '31.04', 'learning_rate': '4.609e-06', 'epoch': '3.226'}\n"}
+,{"stream_name":"stdout","time":5146.946785838,"data":"{'loss': '0.8417', 'grad_norm': '27.59', 'learning_rate': '2.371e-06', 'epoch': '3.63'}\n"}
+,{"stream_name":"stdout","time":5210.30135825,"data":"{'train_runtime': '734.3', 'train_samples_per_second': '43.13', 'train_steps_per_second': '0.675', 'train_loss': '1.432', 'epoch': '4'}\n"}
+,{"stream_name":"stdout","time":5218.934695332,"data":"true_dynamic: finished at 496 optimizer steps, loss=1.432368, peak_allocated_GiB=6.80\n"}
+,{"stream_name":"stdout","time":5295.392000743,"data":"\n"}
+,{"stream_name":"stdout","time":5295.392032479,"data":"base\n"}
+,{"stream_name":"stdout","time":5295.392037713,"data":"      setting  Compositionality correlation  Context variance correlation   RMSE  degenerated_targets\n"}
+,{"stream_name":"stdout","time":5295.392042156,"data":" en-nn|ModAvg                        0.5764                        0.2473 0.8278                    0\n"}
+,{"stream_name":"stdout","time":5295.392046493,"data":"en-nn|HeadAvg                        0.5633                        0.3460 0.7349                    0\n"}
+,{"stream_name":"stdout","time":5295.392050829,"data":" de-nn|ModAvg                        0.4524                        0.3760 0.7274                    0\n"}
+,{"stream_name":"stdout","time":5295.392055064,"data":"de-nn|HeadAvg                        0.7496                        0.4715 0.7039                    0\n"}
+,{"stream_name":"stdout","time":5295.392059609,"data":"    en-pv|Avg                        0.6272                        0.2521 0.8783                    0\n"}
+,{"stream_name":"stdout","time":5295.392065631,"data":"    de-pv|Avg                        0.5909                        0.6141 0.8721                    0\n"}
+,{"stream_name":"stdout","time":5295.392081916,"data":"          合计|                        0.5933                        0.3845 0.7907                    0\n"}
+,{"stream_name":"stdout","time":5295.392085641,"data":"\n"}
+,{"stream_name":"stdout","time":5295.392088232,"data":"seed43\n"}
+,{"stream_name":"stdout","time":5295.392090928,"data":"      setting  Compositionality correlation  Context variance correlation   RMSE  degenerated_targets\n"}
+,{"stream_name":"stdout","time":5295.392093882,"data":" en-nn|ModAvg                        0.5600                        0.3627 0.8311                    0\n"}
+,{"stream_name":"stdout","time":5295.392096716,"data":"en-nn|HeadAvg                        0.5800                        0.3208 0.7197                    0\n"}
+,{"stream_name":"stdout","time":5295.392099684,"data":" de-nn|ModAvg                        0.3952                        0.2495 0.7110                    0\n"}
+,{"stream_name":"stdout","time":5295.392102521,"data":"de-nn|HeadAvg                        0.7836                        0.4573 0.6613                    0\n"}
+,{"stream_name":"stdout","time":5295.392105436,"data":"    en-pv|Avg                        0.6534                        0.4443 0.8342                    0\n"}
+,{"stream_name":"stdout","time":5295.392108273,"data":"    de-pv|Avg                        0.5371                        0.6846 0.9227                    0\n"}
+,{"stream_name":"stdout","time":5295.392111054,"data":"          合计|                        0.5849                        0.4199 0.7800                    0\n"}
+,{"stream_name":"stdout","time":5295.392121214,"data":"\n"}
+,{"stream_name":"stdout","time":5295.392123633,"data":"mlm_fields\n"}
+,{"stream_name":"stdout","time":5295.392125764,"data":"      setting  Compositionality correlation  Context variance correlation   RMSE  degenerated_targets\n"}
+,{"stream_name":"stdout","time":5295.392128102,"data":" en-nn|ModAvg                        0.5909                        0.2937 0.8387                    0\n"}
+,{"stream_name":"stdout","time":5295.392130398,"data":"en-nn|HeadAvg                        0.5520                        0.1715 0.7847                    0\n"}
+,{"stream_name":"stdout","time":5295.39213389,"data":" de-nn|ModAvg                        0.4523                        0.4105 0.7645                    0\n"}
+,{"stream_name":"stdout","time":5295.39213623,"data":"de-nn|HeadAvg                        0.7825                        0.4224 0.6850                    0\n"}
+,{"stream_name":"stdout","time":5295.392138577,"data":"    en-pv|Avg                        0.5848                        0.3949 0.8921                    0\n"}
+,{"stream_name":"stdout","time":5295.392140821,"data":"    de-pv|Avg                        0.4992                        0.3262 0.8946                    0\n"}
+,{"stream_name":"stdout","time":5295.392143065,"data":"          合计|                        0.5769                        0.3365 0.8099                    0\n"}
+,{"stream_name":"stdout","time":5295.392145397,"data":"\n"}
+,{"stream_name":"stdout","time":5295.392147561,"data":"seed_average\n"}
+,{"stream_name":"stdout","time":5295.392149661,"data":"      setting  Compositionality correlation  Context variance correlation   RMSE  degenerated_targets\n"}
+,{"stream_name":"stdout","time":5295.392151891,"data":" en-nn|ModAvg                        0.5893                        0.3803 0.8179                    0\n"}
+,{"stream_name":"stdout","time":5295.392154151,"data":"en-nn|HeadAvg                        0.5864                        0.3267 0.7158                    0\n"}
+,{"stream_name":"stdout","time":5295.392156493,"data":" de-nn|ModAvg                        0.4626                        0.3673 0.7139                    0\n"}
+,{"stream_name":"stdout","time":5295.392158735,"data":"de-nn|HeadAvg                        0.7775                        0.4592 0.6690                    0\n"}
+,{"stream_name":"stdout","time":5295.39216101,"data":"    en-pv|Avg                        0.6568                        0.3402 0.8388                    0\n"}
+,{"stream_name":"stdout","time":5295.392163572,"data":"    de-pv|Avg                        0.5818                        0.6864 0.8796                    0\n"}
+,{"stream_name":"stdout","time":5295.392166122,"data":"          合计|                        0.6091                        0.4267 0.7725                    0\n"}
+,{"stream_name":"stdout","time":5295.392168441,"data":"\n"}
+,{"stream_name":"stdout","time":5295.392170496,"data":"field_average\n"}
+,{"stream_name":"stdout","time":5295.39217261,"data":"      setting  Compositionality correlation  Context variance correlation   RMSE  degenerated_targets\n"}
+,{"stream_name":"stdout","time":5295.392174955,"data":" en-nn|ModAvg                        0.6056                        0.2773 0.8121                    0\n"}
+,{"stream_name":"stdout","time":5295.392177225,"data":"en-nn|HeadAvg                        0.5797                        0.2448 0.7428                    0\n"}
+,{"stream_name":"stdout","time":5295.392179512,"data":" de-nn|ModAvg                        0.4937                        0.4738 0.7361                    0\n"}
+,{"stream_name":"stdout","time":5295.392181783,"data":"de-nn|HeadAvg                        0.7850                        0.4344 0.6524                    0\n"}
+,{"stream_name":"stdout","time":5295.392186415,"data":"    en-pv|Avg                        0.6249                        0.3615 0.8640                    0\n"}
+,{"stream_name":"stdout","time":5295.392188837,"data":"    de-pv|Avg                        0.5790                        0.5740 0.8569                    0\n"}
+,{"stream_name":"stdout","time":5295.392191402,"data":"          合计|                        0.6113                        0.3943 0.7774                    0\n"}
+,{"stream_name":"stdout","time":5295.392193804,"data":"\n"}
+,{"stream_name":"stdout","time":5295.392195977,"data":"shuffled_fixed\n"}
+,{"stream_name":"stdout","time":5295.392198106,"data":"      setting  Compositionality correlation  Context variance correlation   RMSE  degenerated_targets\n"}
+,{"stream_name":"stdout","time":5295.392200382,"data":" en-nn|ModAvg                        0.5600                        0.2388 0.8116                    0\n"}
+,{"stream_name":"stdout","time":5295.392202652,"data":"en-nn|HeadAvg                        0.5546                        0.2803 0.7681                    0\n"}
+,{"stream_name":"stdout","time":5295.392204997,"data":" de-nn|ModAvg                        0.4634                        0.3846 0.7333                    1\n"}
+,{"stream_name":"stdout","time":5295.392207253,"data":"de-nn|HeadAvg                        0.7805                        0.4454 0.6623                    0\n"}
+,{"stream_name":"stdout","time":5295.392209526,"data":"    en-pv|Avg                        0.5718                        0.2245 0.9082                    0\n"}
+,{"stream_name":"stdout","time":5295.392211802,"data":"    de-pv|Avg                        0.5091                        0.4365 0.8988                    0\n"}
+,{"stream_name":"stdout","time":5295.392214073,"data":"          合计|                        0.5732                        0.3350 0.7971                    1\n"}
+,{"stream_name":"stdout","time":5295.392216366,"data":"\n"}
+,{"stream_name":"stdout","time":5295.392218541,"data":"true_fixed\n"}
+,{"stream_name":"stdout","time":5295.392220657,"data":"      setting  Compositionality correlation  Context variance correlation   RMSE  degenerated_targets\n"}
+,{"stream_name":"stdout","time":5295.392222931,"data":" en-nn|ModAvg                        0.5521                        0.2195 0.8327                    0\n"}
+,{"stream_name":"stdout","time":5295.392225178,"data":"en-nn|HeadAvg                        0.5571                        0.2517 0.7859                    0\n"}
+,{"stream_name":"stdout","time":5295.392227456,"data":" de-nn|ModAvg                        0.4545                        0.3339 0.7342                    0\n"}
+,{"stream_name":"stdout","time":5295.392229708,"data":"de-nn|HeadAvg                        0.7742                        0.4383 0.6801                    0\n"}
+,{"stream_name":"stdout","time":5295.39223198,"data":"    en-pv|Avg                        0.6097                        0.3811 0.8864                    0\n"}
+,{"stream_name":"stdout","time":5295.392234253,"data":"    de-pv|Avg                        0.5598                        0.4697 0.8669                    0\n"}
+,{"stream_name":"stdout","time":5295.392236539,"data":"          合计|                        0.5846                        0.3490 0.7977                    0\n"}
+,{"stream_name":"stdout","time":5295.392239324,"data":"\n"}
+,{"stream_name":"stdout","time":5295.392273511,"data":"true_dynamic\n"}
+,{"stream_name":"stdout","time":5295.392280261,"data":"      setting  Compositionality correlation  Context variance correlation   RMSE  degenerated_targets\n"}
+,{"stream_name":"stdout","time":5295.392283874,"data":" en-nn|ModAvg                        0.5620                        0.2080 0.8246                    0\n"}
+,{"stream_name":"stdout","time":5295.392290963,"data":"en-nn|HeadAvg                        0.5588                        0.2095 0.7810                    0\n"}
+,{"stream_name":"stdout","time":5295.392295056,"data":" de-nn|ModAvg                        0.5040                        0.3712 0.7414                    0\n"}
+,{"stream_name":"stdout","time":5295.392298481,"data":"de-nn|HeadAvg                        0.7777                        0.4361 0.6731                    0\n"}
+,{"stream_name":"stdout","time":5295.392301925,"data":"    en-pv|Avg                        0.5581                        0.3344 0.9257                    0\n"}
+,{"stream_name":"stdout","time":5295.392310694,"data":"    de-pv|Avg                        0.4803                        0.4574 0.9166                    0\n"}
+,{"stream_name":"stdout","time":5295.392313524,"data":"          合计|                        0.5735                        0.3361 0.8104                    0\n"}
+,{"stream_name":"stdout","time":5295.392315929,"data":"\n"}
+,{"stream_name":"stdout","time":5295.392317974,"data":"Target-group paired intervals\n"}
+,{"stream_name":"stdout","time":5295.39232013,"data":"     candidate      reference             scope  draws  valid_draws  lower_95  upper_95    delta\n"}
+,{"stream_name":"stdout","time":5295.392322417,"data":"field_average           base           overall   1999         1999   0.00239   0.03354  0.01802\n"}
+,{"stream_name":"stdout","time":5295.392324662,"data":"field_average           base      de-nn|ModAvg   1999         1999   0.00380   0.07916  0.04125\n"}
+,{"stream_name":"stdout","time":5295.392326887,"data":"field_average           base de-nn|ModAvg type   1999         1999  -0.00682   0.12843  0.05652\n"}
+,{"stream_name":"stdout","time":5295.392329129,"data":"field_average   seed_average           overall   1999         1999  -0.01450   0.01924  0.00225\n"}
+,{"stream_name":"stdout","time":5295.392331358,"data":"field_average   seed_average      de-nn|ModAvg   1999         1999  -0.01463   0.07959  0.03107\n"}
+,{"stream_name":"stdout","time":5295.392333611,"data":"field_average   seed_average de-nn|ModAvg type   1999         1999  -0.02376   0.11967  0.04318\n"}
+,{"stream_name":"stdout","time":5295.392335839,"data":"   true_fixed shuffled_fixed           overall   1999         1999  -0.01132   0.03331  0.01132\n"}
+,{"stream_name":"stdout","time":5295.392338098,"data":"   true_fixed shuffled_fixed      de-nn|ModAvg   1999         1999  -0.07197   0.05660 -0.00887\n"}
+,{"stream_name":"stdout","time":5295.392340342,"data":"   true_fixed shuffled_fixed de-nn|ModAvg type   1999         1999  -0.09061   0.06795 -0.00886\n"}
+,{"stream_name":"stdout","time":5295.392342598,"data":" true_dynamic     true_fixed           overall   1999         1999  -0.03172   0.01150 -0.01108\n"}
+,{"stream_name":"stdout","time":5295.392344817,"data":" true_dynamic     true_fixed      de-nn|ModAvg   1999         1999  -0.00092   0.10249  0.04951\n"}
+,{"stream_name":"stdout","time":5295.392347078,"data":" true_dynamic     true_fixed de-nn|ModAvg type   1999         1999  -0.03077   0.11273  0.04237\n"}
+,{"stream_name":"stdout","time":5295.392349338,"data":" true_dynamic           base           overall   1999         1999  -0.05049   0.01054 -0.01980\n"}
+,{"stream_name":"stdout","time":5295.392351576,"data":" true_dynamic           base      de-nn|ModAvg   1999         1999  -0.03982   0.14755  0.05164\n"}
+,{"stream_name":"stdout","time":5295.392353975,"data":" true_dynamic           base de-nn|ModAvg type   1999         1999  -0.11177   0.17320  0.03148\n"}
+,{"stream_name":"stdout","time":5295.392356291,"data":" true_dynamic     mlm_fields           overall   1999         1999  -0.02409   0.01874 -0.00346\n"}
+,{"stream_name":"stdout","time":5295.392358669,"data":" true_dynamic     mlm_fields      de-nn|ModAvg   1999         1999  -0.02310   0.13013  0.05177\n"}
+,{"stream_name":"stdout","time":5295.392363088,"data":" true_dynamic     mlm_fields de-nn|ModAvg type   1999         1999  -0.08644   0.09124  0.00501\n"}
+,{"stream_name":"stdout","time":5295.392365507,"data":" true_dynamic  field_average           overall   1999         1999  -0.06024  -0.01692 -0.03782\n"}
+,{"stream_name":"stdout","time":5295.392367908,"data":" true_dynamic  field_average      de-nn|ModAvg   1999         1999  -0.06158   0.08376  0.01039\n"}
+,{"stream_name":"stdout","time":5295.392370152,"data":" true_dynamic  field_average de-nn|ModAvg type   1999         1999  -0.12811   0.06990 -0.02503\n"}
+,{"stream_name":"stdout","time":5295.392372402,"data":" true_dynamic   seed_average           overall   1999         1999  -0.06287  -0.00728 -0.03557\n"}
+,{"stream_name":"stdout","time":5295.39237464,"data":" true_dynamic   seed_average      de-nn|ModAvg   1999         1999  -0.04510   0.13228  0.04147\n"}
+,{"stream_name":"stdout","time":5295.392376905,"data":" true_dynamic   seed_average de-nn|ModAvg type   1999         1999  -0.11750   0.15515  0.01815\n"}
+,{"stream_name":"stdout","time":5295.392379193,"data":"\n"}
+,{"stream_name":"stdout","time":5295.392381243,"data":"German modifier diagnostics\n"}
+,{"stream_name":"stdout","time":5295.392383408,"data":"          model      setting  target_rho  type_error_corr  context_error_corr\n"}
+,{"stream_name":"stdout","time":5295.392385639,"data":"          base de-nn|ModAvg     0.57592          1.00000             1.00000\n"}
+,{"stream_name":"stdout","time":5295.392387915,"data":"        seed43 de-nn|ModAvg     0.54730          0.98051             0.95361\n"}
+,{"stream_name":"stdout","time":5295.392390143,"data":"    mlm_fields de-nn|ModAvg     0.60239          0.95725             0.92588\n"}
+,{"stream_name":"stdout","time":5295.39239236,"data":"  seed_average de-nn|ModAvg     0.58925          0.99519             0.98825\n"}
+,{"stream_name":"stdout","time":5295.392394565,"data":" field_average de-nn|ModAvg     0.63243          0.98918             0.98142\n"}
+,{"stream_name":"stdout","time":5295.39239686,"data":"shuffled_fixed de-nn|ModAvg     0.57389          0.96215             0.94716\n"}
+,{"stream_name":"stdout","time":5295.392399055,"data":"    true_fixed de-nn|ModAvg     0.56503          0.95752             0.94901\n"}
+,{"stream_name":"stdout","time":5295.39240126,"data":"  true_dynamic de-nn|ModAvg     0.60740          0.95759             0.94953\n"}
+,{"stream_name":"stdout","time":5295.392405332,"data":"Verdict: {\"smoke\": false, \"teacher_proceed\": true, \"student_ran\": true, \"evidence_transfer\": false, \"adaptive_sampling_supported\": false, \"adopt\": false, \"redline\": true, \"secondary\": true, \"primary\": false, \"beats_references\": false, \"evidence_contrast\": {\"type_delta\": -0.008862245781580014, \"type_lower_95\": -0.09061044676785746, \"modifier_delta\": -0.00886699552950837, \"reaches_modifier_mde\": false, \"directional_support\": false}, \"sampling_contrast\": {\"type_delta\": 0.04236718898503833, \"type_lower_95\": -0.03077219051020595, \"modifier_delta\": 0.0495081326037623, \"reaches_modifier_mde\": false, \"directional_support\": false}, \"overall_delta_vs_base\": {\"Compositionality correlation\": -0.01980209524773502, \"Context variance correlation\": -0.04837035419088248, \"RMSE\": 0.019650724123610575}}\n"}
+,{"stream_name":"stderr","time":5300.746371729,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":5300.746403657,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":5300.918744069,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":5300.918804303,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":5301.749436362,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":5301.921108193,"data":"[NbConvertApp] Writing 639045 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":5304.444110563,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":5305.677555183,"data":"[NbConvertApp] Writing 1334091 bytes to __results__.html\n"}
+]

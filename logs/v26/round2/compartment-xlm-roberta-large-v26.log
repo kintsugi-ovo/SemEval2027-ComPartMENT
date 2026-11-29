@@ -1,0 +1,101 @@
+[{"stream_name":"stderr","time":8.269293267,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.269352767,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.269361118,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.26936502,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.896302062,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.896347886000001,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.896368275,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.896372322,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":10.152168785,"data":"Tesla T4\n"}
+,{"stream_name":"stdout","time":10.152204656,"data":"Tesla T4\n"}
+,{"stream_name":"stdout","time":10.152209008,"data":"\n"}
+,{"stream_name":"stdout","time":10.154166803,"data":"revised started on T4 0\n"}
+,{"stream_name":"stdout","time":10.155563842,"data":"original started on T4 1\n"}
+,{"stream_name":"stdout","time":10.156505421,"data":"Waiting for revised, original\n"}
+,{"stream_name":"stdout","time":35.15766848,"data":"Waiting for revised, original\n"}
+,{"stream_name":"stdout","time":60.171613736,"data":"Waiting for revised, original\n"}
+,{"stream_name":"stdout","time":85.159476441,"data":"Waiting for revised, original\n"}
+,{"stream_name":"stdout","time":110.164282101,"data":"Waiting for revised, original\n"}
+,{"stream_name":"stdout","time":135.161894222,"data":"Waiting for revised, original\n"}
+,{"stream_name":"stdout","time":160.168104723,"data":"Waiting for revised, original\n"}
+,{"stream_name":"stdout","time":185.164669686,"data":"ing weights:  70%|██████▉   | 278/398 [00:06\u003c00:02, 43.84it/s]\n"}
+,{"stream_name":"stdout","time":185.164756408,"data":"Loading weights:  73%|███████▎  | 289/398 [00:06\u003c00:02, 50.71it/s]\n"}
+,{"stream_name":"stdout","time":185.164764281,"data":"Loading weights:  75%|███████▌  | 300/398 [00:06\u003c00:01, 53.66it/s]\n"}
+,{"stream_name":"stdout","time":185.164769905,"data":"Loading weights:  77%|███████▋  | 306/398 [00:07\u003c00:01, 48.74it/s]\n"}
+,{"stream_name":"stdout","time":185.164775403,"data":"Loading weights:  79%|███████▊  | 313/398 [00:07\u003c00:01, 47.35it/s]\n"}
+,{"stream_name":"stdout","time":185.164781746,"data":"Loading weights:  81%|████████  | 322/398 [00:07\u003c00:01, 51.18it/s]\n"}
+,{"stream_name":"stdout","time":185.164787263,"data":"Loading weights:  84%|████████▎ | 333/398 [00:07\u003c00:01, 53.99it/s]\n"}
+,{"stream_name":"stdout","time":185.164793775,"data":"Loading weights:  85%|████████▌ | 339/398 [00:07\u003c00:01, 51.69it/s]\n"}
+,{"stream_name":"stdout","time":185.164799196,"data":"Loading weights:  87%|████████▋ | 345/398 [00:07\u003c00:01, 49.55it/s]\n"}
+,{"stream_name":"stdout","time":185.164804588,"data":"Loading weights:  89%|████████▉ | 355/398 [00:08\u003c00:01, 41.50it/s]\n"}
+,{"stream_name":"stdout","time":185.164809706,"data":"Loading weights:  92%|█████████▏| 368/398 [00:08\u003c00:00, 48.66it/s]\n"}
+,{"stream_name":"stdout","time":185.164815113,"data":"Loading weights:  97%|█████████▋| 387/398 [00:08\u003c00:00, 73.27it/s]\n"}
+,{"stream_name":"stdout","time":185.164834948,"data":"Loading weights: 100%|█████████▉| 397/398 [00:08\u003c00:00, 74.85it/s]\n"}
+,{"stream_name":"stdout","time":185.16483985,"data":"Loading weights: 100%|██████████| 398/398 [00:08\u003c00:00, 45.99it/s]\n"}
+,{"stream_name":"stdout","time":185.164844306,"data":"original/revised: 4/24\n"}
+,{"stream_name":"stdout","time":185.164848346,"data":"original/revised: 8/24\n"}
+,{"stream_name":"stdout","time":185.164852288,"data":"original/revised: 12/24\n"}
+,{"stream_name":"stdout","time":185.164856136,"data":"original/revised: 16/24\n"}
+,{"stream_name":"stdout","time":185.16486016,"data":"original/revised: 20/24\n"}
+,{"stream_name":"stdout","time":185.164863687,"data":"original/revised: 24/24\n"}
+,{"stream_name":"stdout","time":185.164867496,"data":"fresh/revised: 4/24\n"}
+,{"stream_name":"stdout","time":185.164870905,"data":"fresh/revised: 8/24\n"}
+,{"stream_name":"stdout","time":185.164874422,"data":"fresh/revised: 12/24\n"}
+,{"stream_name":"stdout","time":185.16487829,"data":"fresh/revised: 16/24\n"}
+,{"stream_name":"stdout","time":185.16488169,"data":"fresh/revised: 20/24\n"}
+,{"stream_name":"stdout","time":185.164885438,"data":"fresh/revised: 24/24\n"}
+,{"stream_name":"stdout","time":185.164889111,"data":"\n"}
+,{"stream_name":"stdout","time":185.165854187,"data":"ading weights:  63%|██████▎   | 251/398 [00:05\u003c00:02, 51.48it/s]\n"}
+,{"stream_name":"stdout","time":185.165873553,"data":"Loading weights:  65%|██████▍   | 257/398 [00:05\u003c00:02, 48.34it/s]\n"}
+,{"stream_name":"stdout","time":185.165878282,"data":"Loading weights:  67%|██████▋   | 267/398 [00:06\u003c00:02, 50.74it/s]\n"}
+,{"stream_name":"stdout","time":185.165882483,"data":"Loading weights:  70%|██████▉   | 278/398 [00:06\u003c00:02, 54.25it/s]\n"}
+,{"stream_name":"stdout","time":185.165886261,"data":"Loading weights:  73%|███████▎  | 289/398 [00:06\u003c00:01, 55.96it/s]\n"}
+,{"stream_name":"stdout","time":185.165890282,"data":"Loading weights:  75%|███████▌  | 300/398 [00:06\u003c00:02, 46.06it/s]\n"}
+,{"stream_name":"stdout","time":185.165894456,"data":"Loading weights:  78%|███████▊  | 312/398 [00:06\u003c00:01, 57.89it/s]\n"}
+,{"stream_name":"stdout","time":185.165898662,"data":"Loading weights:  81%|████████  | 322/398 [00:07\u003c00:01, 57.05it/s]\n"}
+,{"stream_name":"stdout","time":185.165902688,"data":"Loading weights:  83%|████████▎ | 329/398 [00:07\u003c00:01, 57.54it/s]\n"}
+,{"stream_name":"stdout","time":185.165928563,"data":"Loading weights:  84%|████████▍ | 336/398 [00:07\u003c00:01, 47.24it/s]\n"}
+,{"stream_name":"stdout","time":185.165949886,"data":"Loading weights:  87%|████████▋ | 346/398 [00:07\u003c00:00, 56.94it/s]\n"}
+,{"stream_name":"stdout","time":185.165954561,"data":"Loading weights:  89%|████████▉ | 355/398 [00:07\u003c00:00, 46.29it/s]\n"}
+,{"stream_name":"stdout","time":185.165958701,"data":"Loading weights:  92%|█████████▏| 368/398 [00:07\u003c00:00, 55.19it/s]\n"}
+,{"stream_name":"stdout","time":185.165962872,"data":"Loading weights:  95%|█████████▍| 377/398 [00:08\u003c00:00, 53.06it/s]\n"}
+,{"stream_name":"stdout","time":185.165966836,"data":"Loading weights:  97%|█████████▋| 388/398 [00:08\u003c00:00, 49.09it/s]\n"}
+,{"stream_name":"stdout","time":185.165971078,"data":"Loading weights: 100%|██████████| 398/398 [00:08\u003c00:00, 47.29it/s]\n"}
+,{"stream_name":"stdout","time":185.16598495,"data":"fresh/original: 4/24\n"}
+,{"stream_name":"stdout","time":185.165988546,"data":"fresh/original: 8/24\n"}
+,{"stream_name":"stdout","time":185.16599243,"data":"fresh/original: 12/24\n"}
+,{"stream_name":"stdout","time":185.165996232,"data":"fresh/original: 16/24\n"}
+,{"stream_name":"stdout","time":185.165999832,"data":"fresh/original: 20/24\n"}
+,{"stream_name":"stdout","time":185.166003331,"data":"fresh/original: 24/24\n"}
+,{"stream_name":"stdout","time":185.166006763,"data":"\n"}
+,{"stream_name":"stdout","time":185.17111064,"data":"{\n"}
+,{"stream_name":"stdout","time":185.171125992,"data":"  \"fresh_original\": {\n"}
+,{"stream_name":"stdout","time":185.171131633,"data":"    \"eligible_for_review/supported\": 2,\n"}
+,{"stream_name":"stdout","time":185.171136423,"data":"    \"circular_paraphrase/paraphrase_only\": 4,\n"}
+,{"stream_name":"stdout","time":185.17114079,"data":"    \"abstain/ambiguous\": 1,\n"}
+,{"stream_name":"stdout","time":185.171145308,"data":"    \"source_span_mismatch/supported\": 2,\n"}
+,{"stream_name":"stdout","time":185.171149725,"data":"    \"circular_modifier/supported\": 4,\n"}
+,{"stream_name":"stdout","time":185.171154565,"data":"    \"eligible_for_review/paraphrase_only\": 7,\n"}
+,{"stream_name":"stdout","time":185.171159159,"data":"    \"source_span_mismatch/paraphrase_only\": 1,\n"}
+,{"stream_name":"stdout","time":185.171162955,"data":"    \"circular_paraphrase/supported\": 2,\n"}
+,{"stream_name":"stdout","time":185.171167931,"data":"    \"target_unaligned/paraphrase_only\": 1\n"}
+,{"stream_name":"stdout","time":185.171172572,"data":"  },\n"}
+,{"stream_name":"stdout","time":185.171176997,"data":"  \"fresh_revised\": {\n"}
+,{"stream_name":"stdout","time":185.171181266,"data":"    \"eligible_for_review/supported\": 9,\n"}
+,{"stream_name":"stdout","time":185.171185356,"data":"    \"source_span_mismatch/supported\": 14,\n"}
+,{"stream_name":"stdout","time":185.171189607,"data":"    \"target_unaligned/supported\": 1\n"}
+,{"stream_name":"stdout","time":185.171194403,"data":"  },\n"}
+,{"stream_name":"stdout","time":185.171198135,"data":"  \"original_revised\": {\n"}
+,{"stream_name":"stdout","time":185.171202141,"data":"    \"source_span_mismatch/supported\": 17,\n"}
+,{"stream_name":"stdout","time":185.171206077,"data":"    \"eligible_for_review/supported\": 7\n"}
+,{"stream_name":"stdout","time":185.171210101,"data":"  }\n"}
+,{"stream_name":"stdout","time":185.171213797,"data":"}\n"}
+,{"stream_name":"stderr","time":187.736355724,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":187.736384651,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":187.897199014,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":187.897224607,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":188.708947974,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":188.790355822,"data":"[NbConvertApp] Writing 38168 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":191.588670494,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":192.140077802,"data":"[NbConvertApp] Writing 376369 bytes to __results__.html\n"}
+]
